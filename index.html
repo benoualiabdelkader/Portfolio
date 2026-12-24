@@ -1,1041 +1,224 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" dir="ltr">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Abdelkader Benouali — AI Product Designer & Frontend Developer</title>
-    
-    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
-    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
-    
-    <!-- Critical CSS loaded first -->
-    <link rel="stylesheet" href="assets/css/style.css">
-    
-    <!-- Font Awesome with defer for non-blocking -->
-    <link rel="preload" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
-    <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"></noscript>
-    
-    <meta name="description" content="Abdelkader Benouali — AI Product Designer and Frontend Developer building clear, human-centered digital products">
-    <meta name="keywords" content="AI product designer, frontend developer, AI assistants, machine learning, intelligent interfaces, GitHub projects">
-    <meta name="author" content="Abdelkader Benouali">
-    <link rel="icon" type="image/png" href="assets/images/profile.png">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Abdelkader Benouali | AI agent developer</title>
+<meta name="description" content="Portfolio of Abdelkader Benouali, AI agent developer from Beni Saf, Algeria: Baseera, EchoBreaker, LaborWise AI, DzBac-RAG, NeuraSight and more.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Abdelkader Benouali, AI agent developer">
+<meta property="og:description" content="AI agents, retrieval systems and media-literacy tools, built in Beni Saf, Algeria.">
+<meta property="og:image" content="https://benoualiabdelkader.github.io/Portfolio/assets/img/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#a9cbe8">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alexandria:wght@300..900&display=swap">
+<link rel="stylesheet" href="assets/css/style.css">
 </head>
-<body class="dark-mode">
-    <div id="loading-screen">
-        <div class="particle"></div>
-        <div class="particle"></div>
-        <div class="particle"></div>
-        <div class="particle"></div>
-        <div class="particle"></div>
-        <div class="particle"></div>
-        <div class="hourglass-container">
-            <div class="hourglass">
-                <div class="glass-frame-top"></div>
-                <div class="glass-frame-bottom"></div>
-                <div class="glass-top"></div>
-                <div class="glass-middle"></div>
-                <div class="glass-bottom"></div>
-                <div class="sand-top"></div>
-                <div class="sand-vortex"></div>
-                <div class="sand-stream"></div>
-                <div class="sand-mist"></div>
-                <div class="sand-particle"></div>
-                <div class="sand-particle"></div>
-                <div class="sand-particle"></div>
-                <div class="sand-particle"></div>
-                <div class="sand-particle"></div>
-                <div class="sand-particle"></div>
-                <div class="sand-bottom"></div>
-                <div class="sand-ripple"></div>
-                <div class="sand-ripple-2"></div>
-                <div class="splash-particle"></div>
-                <div class="splash-particle"></div>
-                <div class="splash-particle"></div>
-                <div class="splash-particle"></div>
-            </div>
-        </div>
-        <div class="loading-text">Loading</div>
+<body>
+<a class="skip" href="#work" data-ar="انتقل إلى المشاريع">Skip to projects</a>
+
+<header class="top">
+  <a class="brand" href="#home" data-ar="عبد القادر بنعوالي">Abdelkader Benouali</a>
+  <nav aria-label="Main">
+    <a href="#work" data-ar="المشاريع">Work</a>
+    <a href="#about" data-ar="من أنا">About</a>
+    <a href="#contact" data-ar="تواصل">Contact</a>
+  </nav>
+  <button id="lang" type="button" lang="ar" aria-label="التبديل إلى العربية">العربية</button>
+</header>
+
+<main>
+<section class="hero" id="home">
+  <div class="hero-text">
+    <h1 data-ar="عبد القادر<br>بنعوالي">Abdelkader<br>Benouali</h1>
+    <p class="lead" data-ar="أطوّر وكلاء ذكاء اصطناعي يُظهرون أدلتهم، وأدوات تساعد الناس على التفكير قبل المشاركة. طالب ماجستير في الذكاء الاصطناعي والأمن السيبراني، من بني صاف، الجزائر.">I build AI agents that show their evidence, and tools that help people think before they share. Master’s student in AI and cybersecurity, from Beni Saf, Algeria.</p>
+    <p class="acts">
+      <a class="btn" href="#work" data-ar="شاهد المشاريع">See the work</a>
+      <a class="btn line" href="#contact" data-ar="تواصل معي">Get in touch</a>
+    </p>
+  </div>
+  <svg class="sea" viewBox="0 0 1440 200" preserveAspectRatio="none" aria-hidden="true">
+    <path fill="#3f83b8" d="M0 46C180 10 330 78 520 48s330-40 500-6 280 30 420 0v158H0z"/>
+    <path fill="#1d5a8f" d="M0 92c160 26 300-22 480-6s320 44 520 14 300-30 440 2v98H0z"/>
+    <path fill="#0c2338" d="M0 146c220-26 360 22 600 8s380-34 560-8 200 14 280 2v52H0z"/>
+  </svg>
+  <div class="figure"><i class="sun"></i><img id="me" src="assets/img/portrait.webp" width="800" height="800" alt="Portrait of Abdelkader Benouali in a dark felt hat and glasses" fetchpriority="high"></div>
+</section>
+
+<div id="work">
+
+<article class="case baseera" id="baseera">
+  <img class="bleed" src="assets/img/baseera-screens.webp" width="1024" height="571" alt="Three Baseera app screens: the home hub, the share-to-analyze screen, and an analysis result asking whether the post showed a reliable source">
+  <div class="copy">
+    <p class="award" data-ar="المركز الأول، هاكاثون المهارات الرقمية VIRTUALLYEDU 2026">1st place, VIRTUALLYEDU Digital Skills Hackathon 2026</p>
+    <h2 data-ar="بصيرة">Baseera</h2>
+    <p class="big" data-ar="مدرّب للثقافة الرقمية يجيبك بسؤال، لا بحُكم.">A digital-literacy coach that answers with a question, not a verdict.</p>
+    <p data-ar="يحلّل التطبيق النصوص ولقطات الشاشة بحثًا عن الانحياز العاطفي والاستعجال المصطنع ومخاطر الخصوصية، ثم يطرح سؤالًا سقراطيًا حتى يزن المستخدم المحتوى قبل نشره.">The Android app checks text and screenshots for emotional bias, false urgency and privacy risks. Then it asks one Socratic question, so people weigh a post before passing it on.</p>
+    <dl>
+      <div><dt data-ar="دوري">My role</dt><dd data-ar="صاحب الفكرة والمطوّر الرئيسي">Idea and lead development</dd></div>
+      <div><dt data-ar="النتيجة">Result</dt><dd data-ar="75 نقطة، بين أكثر من 8 فرق">75 points, against 8+ teams</dd></div>
+      <div><dt data-ar="التقنيات">Built with</dt><dd>React, TypeScript, Capacitor, LiteLLM, Qwen</dd></div>
+    </dl>
+    <a class="btn" href="https://github.com/benoualiabdelkader/VirtuallyEDU-Erasmus-Project" data-ar="الكود على GitHub">Code on GitHub</a>
+  </div>
+</article>
+
+<article class="case echo" id="echobreaker">
+  <div class="copy">
+    <h2>EchoBreaker</h2>
+    <p class="big" data-ar="شاهد خوارزمية تُضيّق عالمك.">Watch an algorithm shrink your world.</p>
+    <p data-ar="تجربة ويب لهاكاثون اليونسكو العالمي للشباب في التربية الإعلامية: خلاصة محاكاة بأكثر من 60 منشورًا، ومقياس تنوّع مباشر، ولعبة صفّية، ولوحة للمعلّمين.">A web experience for the UNESCO Global MIL Youth Hackathon: a simulated feed of 60+ posts, a live diversity meter, a classroom card game and a dashboard for educators.</p>
+    <dl>
+      <div><dt data-ar="دوري">My role</dt><dd data-ar="المطوّر الرئيسي">Lead developer</dd></div>
+      <div><dt data-ar="التقنيات">Built with</dt><dd>JavaScript, HTML, CSS</dd></div>
+    </dl>
+    <a class="btn" href="https://github.com/benoualiabdelkader/echobreaker" data-ar="الكود على GitHub">Code on GitHub</a>
+  </div>
+  <div class="demo">
+    <p class="demo-say" id="say" aria-live="polite"></p>
+    <div class="feed" id="feed"></div>
+    <div class="meter"><span data-ar="تنوّع الخلاصة">Feed diversity</span><b id="pct" dir="ltr">100%</b><i><u id="bar"></u></i></div>
+    <div class="demo-foot"><button class="btn line" id="reset" type="button" data-ar="اكسر الصدى">Break the echo</button><small data-ar="نسخة مصغّرة من الفكرة، صُنعت لهذه الصفحة.">A tiny version of the idea, made for this page.</small></div>
+  </div>
+  <div class="shots">
+    <img loading="lazy" src="assets/img/echobreaker-feed.webp" width="1400" height="788" alt="EchoBreaker feed simulator with the heading Can You Escape Your Algorithm">
+    <img loading="lazy" src="assets/img/echobreaker-game.webp" width="1400" height="788" alt="Echo Escape, the EchoBreaker classroom card game">
+    <img loading="lazy" src="assets/img/echobreaker-dashboard.webp" width="1400" height="788" alt="EchoBreaker educator dashboard">
+  </div>
+</article>
+
+<article class="case labor" id="laborwise">
+  <div class="copy">
+    <h2>LaborWise AI</h2>
+    <p class="big" data-ar="وكيل لقانون العمل الجزائري يرفض التخمين.">An agent for Algerian labour law that refuses to guess.</p>
+    <p data-ar="يجيب فقط من النصوص القانونية المسترجَعة. وإذا تعارضت المصادر، يحسم ترتيبٌ ثابت للسلطة من خمس درجات. وإذا غاب الدليل، يصرّح بذلك.">It answers only from legal text it has retrieved. When sources disagree, a fixed five-tier authority order decides. When the evidence is missing, it says so.</p>
+    <ol class="steps">
+      <li data-ar="البحث في قاعدة المعرفة">Search the knowledge base</li><li data-ar="تخطيط السؤال">Plan the query</li><li data-ar="تطبيق قواعد السلطة">Apply the authority rules</li><li data-ar="الإجابة مع المصادر">Answer with sources</li>
+    </ol>
+    <dl>
+      <div><dt data-ar="السياق">Context</dt><dd data-ar="تحدّي المتدربين mAIstro 2026 من NeuralSeek">NeuralSeek mAIstro 2026 intern challenge</dd></div>
+      <div><dt data-ar="التقنيات">Built with</dt><dd>NeuralSeek mAIstro, Llama 3.1 8B</dd></div>
+    </dl>
+    <a class="btn" href="https://github.com/benoualiabdelkader/LaborWise-AI" data-ar="كيف بُني">How it was built</a>
+  </div>
+  <div class="sheet">
+    <p class="q" data-ar="كم ساعة إضافية يسمح بها القانون في الجزائر، وكم تزيد أجرتها؟">How much overtime is allowed in Algeria, and how much more does it pay?</p>
+    <div class="nums">
+      <p><b dir="ltr">20%</b><span data-ar="كحدّ أقصى من مدة العمل القانونية">at most, of legal working time</span></p>
+      <p><b dir="ltr">+50%</b><span data-ar="كحدّ أدنى فوق الأجر الساعي العادي">at least, over the normal hourly wage</span></p>
     </div>
+    <ul>
+      <li data-ar="<span>القانون رقم <bdi dir='ltr'>90-11</bdi></span> <em>الدرجة 1</em>">Law No. 90-11 <em>Tier 1</em></li>
+      <li data-ar="<span>الأمر رقم <bdi dir='ltr'>97-03</bdi></span> <em>الدرجة 1</em>">Ordinance No. 97-03 <em>Tier 1</em></li>
+    </ul>
+    <small data-ar="من نتائج الاختبار المسجّلة للوكيل. للاطلاع فقط، وليست استشارة قانونية.">From the agent’s recorded test results. For information, not legal advice.</small>
+  </div>
+</article>
 
-    <div id="website-content" style="display: none;">
-        <a href="#main-content" class="skip-link">Skip to main content</a>
-        
-        <header class="header">
-        <nav class="navbar">
-            <div class="nav-container">
-                <div class="nav-logo">
-                    <a href="#home" class="logo-link"><span class="logo-text">ABZ</span></a>
-                </div>
+<article class="case rag" id="dzbac">
+  <div class="copy">
+    <h2>DzBac-RAG</h2>
+    <p class="big" data-ar="البكالوريا الجزائرية، مهيّأة للاسترجاع.">The Algerian baccalaureate, prepared for retrieval.</p>
+    <p data-ar="مسار بيانات يفحص وينظّف ويصنّف ويقسّم مدوّنة تعليمية بالعربية والفرنسية والإنجليزية. المدوّنة خاصة؛ أما المسار والمخطط والإحصاءات فعلنية.">A data pipeline that audits, cleans, classifies and chunks a school corpus in Arabic, French and English. The corpus is private; the pipeline, schema and statistics are public.</p>
+    <a class="btn" href="https://github.com/benoualiabdelkader/DzBac-RAG" data-ar="المسار على GitHub">Pipeline on GitHub</a>
+  </div>
+  <figure>
+    <canvas id="dots" role="img" aria-label="2,103 dots, one per source file; 1,862 are solid, the documents kept after cleaning"></canvas>
+    <figcaption data-ar="كل نقطة ملف مصدر واحد. النقاط الممتلئة هي 1,862 وثيقة بقيت بعد التنظيف.">Each dot is one source file. The solid ones are the 1,862 documents left after cleaning.</figcaption>
+  </figure>
+  <div class="facts">
+    <p><b>2,103</b><span data-ar="ملفًا مفحوصًا">files inspected</span></p>
+    <p><b>1,862</b><span data-ar="وثيقة نظيفة">clean documents</span></p>
+    <p><b>62,399</b><span data-ar="مقطعًا للاسترجاع">retrieval chunks</span></p>
+    <p><b dir="ltr">29.9M</b><span data-ar="رمزًا (cl100k_base)">tokens (cl100k_base)</span></p>
+  </div>
+</article>
 
-                <ul class="nav-menu">
-                    <li class="nav-item"><a href="#home" class="nav-link">Home</a></li>
-                    <li class="nav-item"><a href="#about" class="nav-link">About</a></li>
-                    <li class="nav-item"><a href="#education" class="nav-link">Education</a></li>
-                    <li class="nav-item"><a href="#skills" class="nav-link">Skills</a></li>
-                    <li class="nav-item"><a href="#experiences" class="nav-link">Experiences</a></li>
-                    <li class="nav-item"><a href="#services" class="nav-link">Services</a></li>
-                    <li class="nav-item"><a href="#projects" class="nav-link">Projects</a></li>
-                    <li class="nav-item"><a href="#certificates" class="nav-link">Certificates</a></li>
-                    <li class="nav-item"><a href="#contact" class="nav-link">Contact</a></li>
-                </ul>
+<article class="case neura" id="neurasight">
+  <div class="copy">
+    <h2>NeuraSight</h2>
+    <p class="big" data-ar="كشف الأشياء والوجوه، من الدفتر إلى لوحة التحكم.">Object and face detection, from notebook to dashboard.</p>
+    <p data-ar="يجمع بين YOLOv8 (80 فئة) ومحركات الوجوه في OpenCV على خادم Colab، ويعرض النتائج في لوحة ويب مستقلة.">YOLOv8 (80 classes) and OpenCV face engines run on a Colab server; a standalone web dashboard shows what they find.</p>
+    <dl><div><dt data-ar="التقنيات">Built with</dt><dd>PyTorch, YOLOv8, OpenCV, Cloudflare Tunnel</dd></div></dl>
+    <a class="btn" href="https://github.com/benoualiabdelkader/NeuraSight" data-ar="الكود على GitHub">Code on GitHub</a>
+  </div>
+  <img loading="lazy" src="assets/img/neurasight-detection.webp" width="1600" height="733" alt="NeuraSight dashboard detecting two people in an uploaded photo">
+</article>
+</div>
 
-                <div class="nav-controls">
-                    <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode and light mode" role="button" aria-pressed="false">
-                        <i class="fas fa-sun" aria-hidden="true"></i>
-                    </button>
-                    <button class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="Toggle mobile navigation menu" aria-expanded="false">
-                        <span aria-hidden="true"></span>
-                        <span aria-hidden="true"></span>
-                        <span aria-hidden="true"></span>
-                    </button>
-                </div>
-            </div>
-        </nav>
-    </header>
+<section class="more" id="more">
+  <h2 data-ar="مشاريع أخرى">More projects</h2>
+  <div class="cards">
+    <a href="https://github.com/benoualiabdelkader/NewsBot"><img loading="lazy" src="assets/img/newsbot.webp" width="1200" height="580" alt=""><b>NewsBot</b><span data-ar="مساعد أخبار يعتمد على Gemini: ملخصات وتحقق من الأخبار.">News assistant on Gemini: digests, summaries and fact-checking.</span></a>
+    <a href="https://github.com/benoualiabdelkader/Wanderlust-AI"><img loading="lazy" src="assets/img/wanderlust.webp" width="1200" height="572" alt=""><b>Wanderlust AI</b><span data-ar="رفيق سفر للوجهات والفنادق والرحلات وبرامج السفر.">Travel companion for destinations, hotels, flights and itineraries.</span></a>
+    <a href="https://github.com/benoualiabdelkader/PrimeVision"><img loading="lazy" src="assets/img/primevision.webp" width="1200" height="533" alt=""><b>PrimeVision</b><span data-ar="اكتشاف الأفلام والمسلسلات ومتابعتها، بواجهة عربية.">Film and series discovery and tracking, with an Arabic interface.</span></a>
+    <a href="https://github.com/benoualiabdelkader/Tech-Nova-Shop"><img loading="lazy" src="assets/img/technova.webp" width="1200" height="580" alt=""><b>Tech Nova Shop</b><span data-ar="واجهة متجر إلكتروني: بحث وسلة ودفع وحسابات.">Storefront demo: search, cart, checkout and accounts.</span></a>
+  </div>
+  <ul class="rows">
+    <li><b>EcoSentinel</b><span data-ar="يتنبأ بحالة تلوث الأنهار من قراءات الحساسات، بنموذج SVM في لوحة Streamlit.">Predicts river pollution from sensor readings with an SVM model in a Streamlit dashboard.</span><a href="https://github.com/benoualiabdelkader/eco-sentinel-project" data-ar="الكود">Code</a></li>
+    <li><b data-ar="وكيل التقديم على الوظائف ATS">ATS Career Agent</b><span data-ar="يبني ملفات التقديم من أدلة شخصية موثقة، بلغة Python وFastAPI.">Builds job applications from a documented evidence base, in Python and FastAPI.</span><i data-ar="خاص">Private</i></li>
+    <li><b data-ar="وكيل ذكاء اصطناعي معياري">Modular AI Agent</b><span data-ar="مهارات قابلة لإعادة الاستخدام وأدوات MCP وRAG على قاعدة معرفة خاصة.">Reusable skills, MCP tools and RAG over a private knowledge base.</span><i data-ar="قيد التطوير">In development</i></li>
+    <li><b data-ar="مولّد جداول التوقيت المدرسية">School Timetable Generator</b><span data-ar="لوحة تحكم عربية لمحرّك جدولة مفتوح المصدر، مع تحليل القيود.">Arabic-first control panel for an open-source scheduling engine, with constraint analysis.</span><i data-ar="خاص">Private</i></li>
+    <li><b data-ar="منصة تحليلات بالذكاء الاصطناعي">AI Analytics Platform</b><span data-ar="منصة متكاملة بـ React وTypeScript وخدمات Node.js وPython.">Full-stack platform with a React and TypeScript front end, Node.js and Python services.</span><i data-ar="خاص">Private</i></li>
+    <li><b>Petit Calin</b><span data-ar="موقع منتجات أُنجز خلال تدريبي في Mobiiworld، بـ React وDrizzle وS3.">Product website from my Mobiiworld internship, with React, Drizzle and S3.</span><a href="https://github.com/benoualiabdelkader/Demo" data-ar="الكود">Code</a></li>
+  </ul>
+</section>
 
-    <main id="main-content">
-        <section id="home" class="hero">
-            <div class="hero-inner">
-                <div class="hero-text">
-                    <h1>Hi, I’m <span class="name">Abdelkader</span></h1>
-                    <div class="typing">
-                        <span id="typedText"></span>
-                        <span class="cursor"></span>
-                    </div>
-                    <p class="description">I design focused AI products and polished interfaces that turn complex ideas into clear, useful experiences. Explore selected work in AI assistants, intelligent analytics, machine learning, and agentic product concepts.</p>
-                    <div class="buttons">
-                        <a href="https://wa.me/213781306713" target="_blank" class="btn btn-primary">WhatsApp Me</a>
-                        <a href="#contact" class="btn btn-outline">Get In Touch</a>
-                    </div>
-                    <div class="socials">
-                        <a href="https://www.linkedin.com/in/benouali-abdelkader-yahia-zakaria-4a917a247/" class="social" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
-                        <a href="https://github.com/benoualiabdelkader" class="social" aria-label="Github"><i class="fab fa-github"></i></a>
-                        <a href="https://www.behance.net/abdelkabenouali" class="social" aria-label="Behance"><i class="fab fa-behance"></i></a>
-                        <a href="https://www.instagram.com/abdelkader_benouali04/" class="social" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
-                        <a href="https://www.facebook.com/abdelkader.benouali.2025/" class="social" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
-                    </div>
-                </div>
-                <div class="hero-image">
-                    <img src="assets/images/profile.jpg" alt="Abdelkader" class="glowing-image">
-                    <div class="hero-decor" aria-hidden="true"></div>
-                </div>
-            </div>
-        </section>
+<section class="ui" id="design">
+  <h2 data-ar="تصاميم واجهات">Interface design</h2>
+  <div class="wall">
+    <figure><img loading="lazy" src="assets/img/ui-aigenx.webp" width="1200" height="575" alt="AIGenX image generation app, three screens"><figcaption data-ar="AIGenX، توليد الصور">AIGenX, image generation</figcaption></figure>
+    <figure><img loading="lazy" src="assets/img/ui-travel.webp" width="1200" height="776" alt="Travel app, three screens"><figcaption data-ar="تطبيق سفر">Travel app</figcaption></figure>
+    <figure><img loading="lazy" src="assets/img/ui-send-money.webp" width="1000" height="750" alt="Money transfer app, three screens"><figcaption data-ar="تحويل الأموال">Send money</figcaption></figure>
+    <figure><img loading="lazy" src="assets/img/ui-fatmote.webp" width="1200" height="675" alt="Fatmote food app screens"><figcaption data-ar="Fatmote، توصيل الطعام">Fatmote, food delivery</figcaption></figure>
+    <figure><img loading="lazy" src="assets/img/ui-movie.webp" width="1000" height="769" alt="Movie app, three screens"><figcaption data-ar="تطبيق أفلام">Movie app</figcaption></figure>
+    <figure><img loading="lazy" src="assets/img/ui-fitness.webp" width="1200" height="800" alt="Fitness and nutrition tracker screens"><figcaption data-ar="اللياقة والتغذية">Fitness and nutrition</figcaption></figure>
+  </div>
+</section>
 
-        <section id="about" class="about">
-            <div class="container">
-                <h2 class="section-title" data-translate="about-title">About Me</h2>
-                <div class="about-content">
-                    <div class="about-text">
-                        <h3 data-translate="about-heading">Passionate Developer & Designer with Creative Vision</h3>
-                        <p data-translate="about-description">
-                            I am a dedicated AI enthusiast, accomplished UI/UX designer, versatile front end developer, and experienced IT support specialist with over three years of professional expertise in designing, developing, and delivering innovative, user centric digital solutions. My work blends creativity, technical precision, and emerging technologies to build seamless experiences that solve real world problems, optimize performance, and empower users. With a strong foundation in modern frameworks, problem solving, and cross functional collaboration, I continually push boundaries to transform ideas into impactful digital products that drive innovation and success.
-                        </p>
-                        <div class="about-stats">
-                            <div class="stat">
-                                <span class="stat-number" id="projectsCompleted">20</span><span class="stat-suffix">+</span>
-                                <span class="stat-label" data-translate="projects-completed">Projects Completed</span>
-                            </div>
-                            <div class="stat">
-                                <span class="stat-number" id="yearsExperience">3</span><span class="stat-suffix">+</span>
-                                <span class="stat-label" data-translate="years-experience">Years Experience</span>
-                            </div>
-                            <div class="stat">
-                                <span class="stat-number" id="clientSatisfied">90</span><span class="stat-suffix">%</span>
-                                <span class="stat-label">Client Satisfied</span>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="about-image">
-                        <img src="assets/images/profile.jpg" alt="About ABZ" class="about-img">
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <section id="education" class="education">
-            <div class="container">
-                <h2 class="section-title">Education</h2>
-                
-                <div class="edu-timeline">
-                    <div class="edu-timeline-track"></div>
-                    <div class="edu-timeline-item active">
-                        <span class="edu-timeline-dot"></span>
-                        <span class="edu-timeline-label">2019</span>
-                    </div>
-                    <div class="edu-timeline-item">
-                        <span class="edu-timeline-dot"></span>
-                        <span class="edu-timeline-label">2022</span>
-                    </div>
-                    <div class="edu-timeline-item">
-                        <span class="edu-timeline-dot"></span>
-                        <span class="edu-timeline-label">2025</span>
-                    </div>
-                </div>
-                
-                <div class="education-grid">
-                    <div class="edu-card">
-                        <div class="edu-card-icon" aria-hidden="true">
-                            <i class="fas fa-school"></i>
-                        </div>
-                        <div class="edu-card-content">
-                            <h3 class="edu-title">Baccalaureate – Experimental Sciences</h3>
-                            <p class="edu-institution">Ben Issa Attar High School, Ain Temouchent</p>
-                            <div class="edu-details-row">
-                                <span class="edu-grade">GPA: 3.06/4</span>
-                                <span class="edu-period">2019–2022</span>
-                                <span class="edu-status finished">Finished</span>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="edu-card">
-                        <div class="edu-card-icon" aria-hidden="true">
-                            <i class="fas fa-laptop-code"></i>
-                        </div>
-                        <div class="edu-card-content">
-                            <h3 class="edu-title">Bachelor's in Computer Science – Information Systems</h3>
-                            <p class="edu-institution">University of Ain Temouchent, Algeria</p>
-                            <div class="edu-details-row">
-                                <span class="edu-grade">GRADE: B</span>
-                                <span class="edu-period">2022–2025</span>
-                                <span class="edu-status graduated">Graduated</span>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="edu-card">
-                        <div class="edu-card-icon" aria-hidden="true">
-                            <i class="fas fa-user-graduate"></i>
-                        </div>
-                        <div class="edu-card-content">
-                            <h3 class="edu-title">Master's in Cybersecurity &amp; Artificial Intelligence</h3>
-                            <p class="edu-institution">University of Ain Temouchent, Algeria</p>
-                            <div class="edu-details-row">
-                                <span class="edu-grade"></span>
-                                <span class="edu-period">2025–Present</span>
-                                <span class="edu-status ongoing">Ongoing</span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <section id="skills" class="skills">
-            <div class="container">
-                <h2 class="section-title" data-translate="skills-title">Skills</h2>
-
-                <div class="skills-grid" role="list" aria-label="Skills list">
-                    <div class="skill-box" role="listitem" tabindex="0" data-animate="float">
-                        <div class="skill-icon"><i class="fab fa-html5" aria-hidden="true"></i></div>
-                        <div class="skill-name">HTML</div>
-                    </div>
-
-                    <div class="skill-box" role="listitem" tabindex="0" data-animate="float-y">
-                        <div class="skill-icon"><i class="fab fa-css3-alt" aria-hidden="true"></i></div>
-                        <div class="skill-name">CSS</div>
-                    </div>
-
-                    <div class="skill-box" role="listitem" tabindex="0" data-animate="float">
-                        <div class="skill-icon"><i class="fab fa-figma" aria-hidden="true"></i></div>
-                        <div class="skill-name">Figma</div>
-                    </div>
-
-                    <div class="skill-box" role="listitem" tabindex="0" data-animate="float">
-                        <div class="skill-icon"><i class="fab fa-js-square" aria-hidden="true"></i></div>
-                        <div class="skill-name">JavaScript</div>
-                    </div>
-
-                    <div class="skill-box" role="listitem" tabindex="0" data-animate="float-y">
-                        <div class="skill-icon"><i class="fab fa-python" aria-hidden="true"></i></div>
-                        <div class="skill-name">Python</div>
-                    </div>
-
-                    <div class="skill-box" role="listitem" tabindex="0" data-animate="float">
-                        <div class="skill-icon c-language-icon">C</div>
-                        <div class="skill-name">C</div>
-                    </div>
-
-                    <div class="skill-box" role="listitem" tabindex="0" data-animate="float-y">
-                        <div class="skill-icon"><i class="fab fa-java" aria-hidden="true"></i></div>
-                        <div class="skill-name">Java</div>
-                    </div>
-
-                    <div class="skill-box" role="listitem" tabindex="0" data-animate="float">
-                        <div class="skill-icon"><i class="fas fa-database" aria-hidden="true"></i></div>
-                        <div class="skill-name">SQL</div>
-                    </div>
-
-                    <div class="skill-box" role="listitem" tabindex="0" data-animate="float-y">
-                        <div class="skill-icon"><i class="fas fa-headset" aria-hidden="true"></i></div>
-                        <div class="skill-name">IT Support</div>
-                    </div>
-
-                    <div class="skill-box" role="listitem" tabindex="0" data-animate="float-y">
-                        <div class="skill-icon"><i class="fas fa-file-word" aria-hidden="true"></i></div>
-                        <div class="skill-name">Word</div>
-                    </div>
-
-                    <div class="skill-box" role="listitem" tabindex="0" data-animate="float">
-                        <div class="skill-icon"><i class="fas fa-file-powerpoint" aria-hidden="true"></i></div>
-                        <div class="skill-name">PowerPoint</div>
-                    </div>
-
-                    <div class="skill-box" role="listitem" tabindex="0" data-animate="float-y">
-                        <div class="skill-icon"><i class="fas fa-file-excel" aria-hidden="true"></i></div>
-                        <div class="skill-name">Excel</div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <section id="experiences" class="experiences">
-            <div class="container">
-                <h2 class="section-title">Experiences</h2>
-
-                <div class="experience-list">
-                    <article class="experience-item">
-                        <div class="experience-icon" aria-hidden="true">
-                            <i class="fas fa-user-tie"></i>
-                        </div>
-                        <div class="experience-content">
-                            <h3 class="experience-role">Social Media Manager</h3>
-                            <p class="experience-company"><strong>Ben Issa Attar High School</strong> &middot; Temps partiel</p>
-                            <p class="experience-period">sept. 2022 - aujourd'hui &middot; 3 ans 1 mois</p>
-                            <p class="experience-location">Ghar El Baroud, Algérie &middot; À distance</p>
-                            <ul class="experience-details">
-                                <li>Managed the official Facebook page of Ben Issa Attar High School Ghar El Baroud.</li>
-                                <li>Oversaw comments and interactions, responding to followers.</li>
-                                <li>Published and removed content as needed.</li>
-                                <li>Developed and optimized the page to increase engagement.</li>
-                                <li>Shared exam results and important school announcements in a timely manner.</li>
-                            </ul>
-                        </div>
-                    </article>
-                </div>
-            </div>
-        </section>
-
-        <section id="services" class="services">
-            <div class="container">
-                <h2 class="section-title" data-translate="services-title">My Services</h2>
-                <div class="services-grid">
-                    <div class="service-card">
-                        <div class="service-icon">
-                            <i class="fas fa-code"></i>
-                        </div>
-                        <h3 class="service-title" data-translate="frontend-dev">Frontend Development</h3>
-                        <p class="service-description" data-translate="frontend-dev-desc">
-                            Creating responsive and interactive websites using HTML, CSS, JavaScript, and modern frameworks to ensure optimal user experience.
-                        </p>
-                    </div>
-                    <div class="service-card">
-                        <div class="service-icon">
-                            <i class="fas fa-paint-brush"></i>
-                        </div>
-                        <h3 class="service-title" data-translate="ui-design">UI/UX Design</h3>
-                        <p class="service-description" data-translate="ui-design-desc">
-                            Designing intuitive and visually appealing user interfaces that enhance user experience and drive engagement through thoughtful design principles.
-                        </p>
-                    </div>
-                    <div class="service-card">
-                        <div class="service-icon">
-                            <i class="fas fa-robot"></i>
-                        </div>
-                        <h3 class="service-title" data-translate="ai-chatbot">AI Chatbot Development</h3>
-                        <p class="service-description" data-translate="ai-chatbot-desc">
-                            Developing intelligent chatbots and AI-powered conversational interfaces to automate customer service and enhance user interaction.
-                        </p>
-                    </div>
-                    <div class="service-card">
-                        <div class="service-icon">
-                            <i class="fas fa-file-powerpoint"></i>
-                        </div>
-                        <h3 class="service-title" data-translate="presentation">Presentation Design</h3>
-                        <p class="service-description" data-translate="presentation-desc">
-                            Creating compelling and professional presentations that effectively communicate your message and captivate your audience.
-                        </p>
-                    </div>
-                    <div class="service-card">
-                        <div class="service-icon">
-                            <i class="fas fa-microphone"></i>
-                        </div>
-                        <h3 class="service-title" data-translate="voice-over">Voice Over Services</h3>
-                        <p class="service-description" data-translate="voice-over-desc">
-                            Professional voice-over services for presentations, videos, and multimedia content with clear articulation and engaging delivery.
-                        </p>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <section id="projects" class="projects">
-            <div class="container">
-                <p class="section-kicker">Selected work from GitHub</p>
-                <h2 class="section-title" data-translate="projects-title">AI Projects &amp; Intelligent Experiences</h2>
-                <p class="section-lead">A curated set of AI-focused work. Each card links back to its original GitHub repository without changing the source project.</p>
-                <div class="project-filters" id="projectFilters" role="group" aria-label="Filter AI projects"></div>
-                <div class="projects-grid">
-                    <div class="project-card ai-featured" data-project="101" data-type="ai,webdev">
-                        <div class="project-image">
-                            <img src="Project/Presentaion/Artificial%20Intelligence.PNG" alt="ATS AI Career Application Agent" loading="lazy">
-                            <div class="project-overlay"><button class="project-btn">View Details</button></div>
-                        </div>
-                        <div class="project-info">
-                            <span class="project-eyebrow">AI career systems</span>
-                            <h3 class="project-title">ATS — Career Application Agent</h3>
-                            <p class="project-description">A local AI career operating system for grounded, ATS-optimized application packages.</p>
-                            <div class="project-tags"><span class="tag">AI workflow</span><span class="tag">Python</span><span class="tag">FastAPI</span></div>
-                        </div>
-                    </div>
-                    <div class="project-card ai-featured" data-project="102" data-type="ai,ml">
-                        <div class="project-image">
-                            <img src="Project/Presentaion/multimodal.PNG" alt="Adaptive Blended Assessment AI analytics" loading="lazy">
-                            <div class="project-overlay"><button class="project-btn">View Details</button></div>
-                        </div>
-                        <div class="project-info">
-                            <span class="project-eyebrow">AI education analytics</span>
-                            <h3 class="project-title">Adaptive Blended Assessment</h3>
-                            <p class="project-description">AI-driven academic writing analytics that turns learning signals into traceable feedback and risk insights.</p>
-                            <div class="project-tags"><span class="tag">AI analytics</span><span class="tag">NLP</span><span class="tag">TypeScript</span></div>
-                        </div>
-                    </div>
-                    <div class="project-card ai-featured" data-project="103" data-type="ai,blueprint">
-                        <div class="project-image">
-                            <img src="Project/Presentaion/SAFE.PNG" alt="ATLAS agentic cinematic production blueprint" loading="lazy">
-                            <div class="project-overlay"><button class="project-btn">View Details</button></div>
-                        </div>
-                        <div class="project-info">
-                            <span class="project-eyebrow">Agentic product blueprint</span>
-                            <h3 class="project-title">ATLAS — Agentic Cinematic Production</h3>
-                            <p class="project-description">A structured blueprint for orchestrating generative AI agents across screenplay, scene, and production workflows.</p>
-                            <div class="project-tags"><span class="tag">Agents</span><span class="tag">Gemini</span><span class="tag">Architecture</span></div>
-                        </div>
-                    </div>
-                    <div class="project-card ai-featured" data-project="104" data-type="ai,ml">
-                        <div class="project-image">
-                            <img src="Project/Presentaion/Artificial%20Intelligence.PNG" alt="EcoSentinel environmental machine learning" loading="lazy">
-                            <div class="project-overlay"><button class="project-btn">View Details</button></div>
-                        </div>
-                        <div class="project-info">
-                            <span class="project-eyebrow">Machine learning for impact</span>
-                            <h3 class="project-title">EcoSentinel AI</h3>
-                            <p class="project-description">An environmental ML concept using classification and visual analytics to surface pollution risk signals.</p>
-                            <div class="project-tags"><span class="tag">Machine learning</span><span class="tag">Scikit-learn</span><span class="tag">Streamlit</span></div>
-                        </div>
-                    </div>
-                    <div class="project-card ai-featured" data-project="13" data-type="ai,chatbot">
-                        <div class="project-image">
-                            <img src="Project/Ai%20chatbot/Wanderlust-AI/design01.png" alt="Wanderlust AI travel companion" loading="lazy">
-                            <div class="project-overlay"><button class="project-btn">View Details</button></div>
-                        </div>
-                        <div class="project-info">
-                            <span class="project-eyebrow">AI assistant</span>
-                            <h3 class="project-title">Wanderlust AI — Travel Companion</h3>
-                            <p class="project-description">An AI-powered travel companion for personalized recommendations and smart itinerary planning.</p>
-                            <div class="project-tags"><span class="tag">Gemini</span><span class="tag">AI assistant</span><span class="tag">Travel tech</span></div>
-                        </div>
-                    </div>
-                    <div class="project-card ai-featured" data-project="14" data-type="ai,chatbot">
-                        <div class="project-image">
-                            <img src="Project/Ai%20chatbot/NewsBot/Capture.png" alt="NewsBot AI news assistant" loading="lazy">
-                            <div class="project-overlay"><button class="project-btn">View Details</button></div>
-                        </div>
-                        <div class="project-info">
-                            <span class="project-eyebrow">AI assistant</span>
-                            <h3 class="project-title">NewsBot — AI News Assistant</h3>
-                            <p class="project-description">A Gemini-powered chatbot demo with a clear distinction between live capabilities and mock news data.</p>
-                            <div class="project-tags"><span class="tag">Gemini</span><span class="tag">Chatbot</span><span class="tag">Node.js</span></div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-        <section id="certificates" class="certificates">
-            <div class="container">
-                <h2 class="section-title" data-translate="certificates-title">Certifications</h2>
-                <div class="certificates-slider-container">
-                    <div class="certificates-slider" id="certificatesSlider">
-                        
-
-                        <div class="certificate-slide active">
-                            <div class="certificate-glass-card">
-                                <div class="certificate-icon">
-                                    <i class="fab fa-google"></i>
-                                </div>
-                                <div class="certificate-content">
-                                    <h3>Google AI Essentials</h3>
-                                    <p class="certificate-issuer">Google</p>
-                                    <p class="certificate-year">2024</p>
-                                    <p class="certificate-description">Comprehensive understanding of AI fundamentals, machine learning concepts, and practical applications</p>
-                                    <div class="certificate-skills">
-                                        <span class="skill-tag">AI/ML</span>
-                                        <span class="skill-tag">Google AI</span>
-                                        <span class="skill-tag">Machine Learning</span>
-                                    </div>
-                                    <button class="view-certificate-btn" data-cert="Certifications/Google AI Essentials/Google AI Essentials.PNG">
-                                        <i class="fas fa-eye"></i> <span data-translate="btn-view-certificate">View Certificate</span>
-                                    </button>
-                                </div>
-                            </div>
-                        </div>
-
-                        <div class="certificate-slide">
-                            <div class="certificate-glass-card">
-                                <div class="certificate-icon">
-                                    <i class="fab fa-google"></i>
-                                </div>
-                                <div class="certificate-content">
-                                    <h3>Google IT Support Professional</h3>
-                                    <p class="certificate-issuer">Google</p>
-                                    <p class="certificate-year">2024</p>
-                                    <p class="certificate-description">Complete IT support program covering networking, operating systems, system administration, and IT security</p>
-                                    <div class="certificate-skills">
-                                        <span class="skill-tag">IT Support</span>
-                                        <span class="skill-tag">Networking</span>
-                                        <span class="skill-tag">Security</span>
-                                        <span class="skill-tag">System Admin</span>
-                                    </div>
-                                    <button class="view-certificate-btn" data-cert="Certifications/Google IT Support/Google IT Support.jpeg">
-                                        <i class="fas fa-eye"></i> <span data-translate="btn-view-certificate">View Certificate</span>
-                                    </button>
-                                </div>
-                            </div>
-                        </div>
-
-                        <div class="certificate-slide">
-                            <div class="certificate-glass-card">
-                                <div class="certificate-icon">
-                                    <i class="fas fa-shield-alt"></i>
-                                </div>
-                                <div class="certificate-content">
-                                    <h3>IT Security: Defense against the Digital Dark Arts</h3>
-                                    <p class="certificate-issuer">Google</p>
-                                    <p class="certificate-year">2024</p>
-                                    <p class="certificate-description">IT security fundamentals, threat detection, incident response, and cybersecurity best practices</p>
-                                    <div class="certificate-skills">
-                                        <span class="skill-tag">Cybersecurity</span>
-                                        <span class="skill-tag">Threat Detection</span>
-                                        <span class="skill-tag">Incident Response</span>
-                                    </div>
-                                    <button class="view-certificate-btn" data-cert="Certifications/Google IT Support/IT Security.jpeg">
-                                        <i class="fas fa-eye"></i> <span data-translate="btn-view-certificate">View Certificate</span>
-                                    </button>
-                                </div>
-                            </div>
-                        </div>
-
-                        <div class="certificate-slide">
-                            <div class="certificate-glass-card">
-                                <div class="certificate-icon">
-                                    <i class="fas fa-desktop"></i>
-                                </div>
-                                <div class="certificate-content">
-                                    <h3>Operating Systems and You: Becoming a Power User</h3>
-                                    <p class="certificate-issuer">Google</p>
-                                    <p class="certificate-year">2024</p>
-                                    <p class="certificate-description">Operating systems fundamentals, Windows and Linux administration, file systems, and process management</p>
-                                    <div class="certificate-skills">
-                                        <span class="skill-tag">Operating Systems</span>
-                                        <span class="skill-tag">Windows</span>
-                                        <span class="skill-tag">Linux</span>
-                                    </div>
-                                    <button class="view-certificate-btn" data-cert="Certifications/Google IT Support/Operating Systems.jpeg">
-                                        <i class="fas fa-eye"></i> <span data-translate="btn-view-certificate">View Certificate</span>
-                                    </button>
-                                </div>
-                            </div>
-                        </div>
-
-                        <div class="certificate-slide">
-                            <div class="certificate-glass-card">
-                                <div class="certificate-icon">
-                                    <i class="fas fa-server"></i>
-                                </div>
-                                <div class="certificate-content">
-                                    <h3>System Administration and IT Infrastructure Services</h3>
-                                    <p class="certificate-issuer">Google</p>
-                                    <p class="certificate-year">2024</p>
-                                    <p class="certificate-description">System administration, cloud infrastructure, directory services, and organizational unit management</p>
-                                    <div class="certificate-skills">
-                                        <span class="skill-tag">System Admin</span>
-                                        <span class="skill-tag">Cloud Infrastructure</span>
-                                        <span class="skill-tag">Directory Services</span>
-                                    </div>
-                                    <button class="view-certificate-btn" data-cert="Certifications/Google IT Support/System Administration and IT Infrastructure Services.jpeg">
-                                        <i class="fas fa-eye"></i> <span data-translate="btn-view-certificate">View Certificate</span>
-                                    </button>
-                                </div>
-                            </div>
-                        </div>
-
-                        <div class="certificate-slide">
-                            <div class="certificate-glass-card">
-                                <div class="certificate-icon">
-                                    <i class="fas fa-tools"></i>
-                                </div>
-                                <div class="certificate-content">
-                                    <h3>Technical Support Fundamentals</h3>
-                                    <p class="certificate-issuer">Google</p>
-                                    <p class="certificate-year">2024</p>
-                                    <p class="certificate-description">Core technical support skills: troubleshooting and customer service.</p>
-                                    <div class="certificate-skills">
-                                        <span class="skill-tag">Technical Support</span>
-                                        <span class="skill-tag">Troubleshooting</span>
-                                        <span class="skill-tag">Customer Care</span>
-                                    </div>
-                                    <button class="view-certificate-btn" data-cert="Certifications/Google IT Support/Technical Support Fundamentals.jpeg">
-                                        <i class="fas fa-eye"></i> <span data-translate="btn-view-certificate">View Certificate</span>
-                                    </button>
-                                </div>
-                            </div>
-                        </div>
-
-                        <div class="certificate-slide">
-                            <div class="certificate-glass-card">
-                                <div class="certificate-icon">
-                                    <i class="fas fa-network-wired"></i>
-                                </div>
-                                <div class="certificate-content">
-                                    <h3>The Bits and Bytes of Computer Networking</h3>
-                                    <p class="certificate-issuer">Google</p>
-                                    <p class="certificate-year">2024</p>
-                                    <p class="certificate-description">Computer networking fundamentals, TCP/IP, routing, switching, and network troubleshooting</p>
-                                    <div class="certificate-skills">
-                                        <span class="skill-tag">Networking</span>
-                                        <span class="skill-tag">TCP/IP</span>
-                                        <span class="skill-tag">Routing</span>
-                                        <span class="skill-tag">Switching</span>
-                                    </div>
-                                    <button class="view-certificate-btn" data-cert="Certifications/Google IT Support/The Bits and Bytes of Computer Networking.jpeg">
-                                        <i class="fas fa-eye"></i> <span data-translate="btn-view-certificate">View Certificate</span>
-                                    </button>
-                                </div>
-                            </div>
-                        </div>
-
-                        <div class="certificate-slide">
-                            <div class="certificate-glass-card">
-                                <div class="certificate-icon">
-                                    <i class="fab fa-microsoft"></i>
-                                </div>
-                                <div class="certificate-content">
-                                    <h3>Microsoft 365 Fundamentals</h3>
-                                    <p class="certificate-issuer">Microsoft</p>
-                                    <p class="certificate-year">2024</p>
-                                    <p class="certificate-description">Microsoft 365 cloud services and Office applications mastery including Word, Excel, and PowerPoint</p>
-                                    <div class="certificate-skills">
-                                        <span class="skill-tag">Microsoft 365</span>
-                                        <span class="skill-tag">Cloud Services</span>
-                                        <span class="skill-tag">Office Suite</span>
-                                    </div>
-                                    <button class="view-certificate-btn" data-cert="Certifications/Microsoft 365 Fundamentals/Microsoft 365 Fundamentals.jpeg">
-                                        <i class="fas fa-eye"></i> <span data-translate="btn-view-certificate">View Certificate</span>
-                                    </button>
-                                </div>
-                            </div>
-                        </div>
-
-                        <div class="certificate-slide">
-                            <div class="certificate-glass-card">
-                                <div class="certificate-icon">
-                                    <i class="fas fa-file-excel"></i>
-                                </div>
-                                <div class="certificate-content">
-                                    <h3>Work Smarter with Microsoft Excel</h3>
-                                    <p class="certificate-issuer">Microsoft</p>
-                                    <p class="certificate-year">2024</p>
-                                    <p class="certificate-description">Advanced Excel techniques, data analysis, formulas, pivot tables, and productivity features</p>
-                                    <div class="certificate-skills">
-                                        <span class="skill-tag">Excel</span>
-                                        <span class="skill-tag">Data Analysis</span>
-                                        <span class="skill-tag">Pivot Tables</span>
-                                        <span class="skill-tag">Formulas</span>
-                                    </div>
-                                    <button class="view-certificate-btn" data-cert="Certifications/Microsoft 365 Fundamentals/Work Smarter with Microsoft Excel.PNG">
-                                        <i class="fas fa-eye"></i> <span data-translate="btn-view-certificate">View Certificate</span>
-                                    </button>
-                                </div>
-                            </div>
-                        </div>
-
-                        <div class="certificate-slide">
-                            <div class="certificate-glass-card">
-                                <div class="certificate-icon">
-                                    <i class="fas fa-file-powerpoint"></i>
-                                </div>
-                                <div class="certificate-content">
-                                    <h3>Work Smarter with Microsoft PowerPoint</h3>
-                                    <p class="certificate-issuer">Microsoft</p>
-                                    <p class="certificate-year">2024</p>
-                                    <p class="certificate-description">Professional presentation design, slide layouts, animations, and advanced PowerPoint features</p>
-                                    <div class="certificate-skills">
-                                        <span class="skill-tag">PowerPoint</span>
-                                        <span class="skill-tag">Presentation Design</span>
-                                        <span class="skill-tag">Animations</span>
-                                    </div>
-                                    <button class="view-certificate-btn" data-cert="Certifications/Microsoft 365 Fundamentals/Work Smarter with Microsoft PowerPoint.PNG">
-                                        <i class="fas fa-eye"></i> <span data-translate="btn-view-certificate">View Certificate</span>
-                                    </button>
-                                </div>
-                            </div>
-                        </div>
-
-                        <div class="certificate-slide">
-                            <div class="certificate-glass-card">
-                                <div class="certificate-icon">
-                                    <i class="fas fa-file-word"></i>
-                                </div>
-                                <div class="certificate-content">
-                                    <h3>Work Smarter with Microsoft Word</h3>
-                                    <p class="certificate-issuer">Microsoft</p>
-                                    <p class="certificate-year">2024</p>
-                                    <p class="certificate-description">Advanced Word processing, document formatting, collaboration features, and productivity techniques</p>
-                                    <div class="certificate-skills">
-                                        <span class="skill-tag">Word</span>
-                                        <span class="skill-tag">Document Formatting</span>
-                                        <span class="skill-tag">Collaboration</span>
-                                    </div>
-                                    <button class="view-certificate-btn" data-cert="Certifications/Microsoft 365 Fundamentals/Work Smarter with Microsoft Word.PNG">
-                                        <i class="fas fa-eye"></i> <span data-translate="btn-view-certificate">View Certificate</span>
-                                    </button>
-                                </div>
-                            </div>
-                        </div>
-
-                        <div class="certificate-slide">
-                            <div class="certificate-glass-card">
-                                <div class="certificate-icon">
-                                    <i class="fas fa-graduation-cap"></i>
-                                </div>
-                                <div class="certificate-content">
-                                    <h3>Advanced Computing Track</h3>
-                                    <p class="certificate-issuer">Algerian-American Summer University</p>
-                                    <p class="certificate-year">2025</p>
-                                    <p class="certificate-description">Advanced computing concepts, algorithms, and modern software practices.</p>
-                                    <div class="certificate-skills">
-                                        <span class="skill-tag">Advanced Computing</span>
-                                        <span class="skill-tag">Algorithms</span>
-                                        <span class="skill-tag">Software Dev</span>
-                                    </div>
-                                    
-                                    <button class="view-certificate-btn" data-cert="Certifications/Advanced Computing Track – Algerian-American Summer University 202/Advanced Computing Track – Algerian-American Summer University 2025.jpg">
-                                        <i class="fas fa-eye"></i> <span data-translate="btn-view-certificate">View Certificate</span>
-                                    </button>
-                                </div>
-                            </div>
-                        </div>
-
-                    </div>
-
-                    
-                    <div class="slider-navigation">
-                        <button class="slider-btn prev-btn" id="prevBtn">
-                            <i class="fas fa-chevron-left"></i>
-                        </button>
-                        <div class="slider-dots" id="sliderDots">
-                            <span class="dot active" data-slide="0"></span>
-                            <span class="dot" data-slide="1"></span>
-                            <span class="dot" data-slide="2"></span>
-                            <span class="dot" data-slide="3"></span>
-                            <span class="dot" data-slide="4"></span>
-                            <span class="dot" data-slide="5"></span>
-                            <span class="dot" data-slide="6"></span>
-                            <span class="dot" data-slide="7"></span>
-                            <span class="dot" data-slide="8"></span>
-                            <span class="dot" data-slide="9"></span>
-                            <span class="dot" data-slide="10"></span>
-                            <span class="dot" data-slide="11"></span>
-                        </div>
-                        <button class="slider-btn next-btn" id="nextBtn">
-                            <i class="fas fa-chevron-right"></i>
-                        </button>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        
-        <section id="contact" class="contact">
-            <div class="container">
-                <h2 class="section-title" data-translate="contact-title">Let's Work Together</h2>
-                <p class="contact-subtitle" data-translate="contact-subtitle">Have a project in mind? Let's discuss how we can bring your ideas to life.</p>
-                <div class="contact-content">
-                    <div class="contact-info">
-                        <div class="contact-item">
-                            <i class="fas fa-envelope"></i>
-                            <div>
-                                <h3 data-translate="contact-email">Email</h3>
-                                <p>abdelkaderbenouali301@gmail.com</p>
-
-                                
-                                <div class="mini-voice-player" id="miniVoicePlayer" aria-hidden="true">
-                                    <div class="mini-player-left">
-                                        <button class="mini-play-btn" id="miniPlayBtn" aria-label="Play/Pause">
-                                            <i class="fas fa-play" id="miniPlayIcon"></i>
-                                        </button>
-                                        <div class="mini-player-info">
-                                            <div class="mini-title" id="miniVoiceTitle">Playing: Voice Over</div>
-                                            <div class="mini-sub" id="miniVoiceSub">Listening in background</div>
-                                        </div>
-                                    </div>
-                                    <div class="mini-visual" aria-hidden="true">
-                                        <div class="mini-bars" aria-hidden="true">
-                                            <span></span><span></span><span></span><span></span>
-                                        </div>
-                                    </div>
-                                    <button class="mini-close" id="miniCloseBtn" aria-label="Close mini player">✕</button>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="contact-item">
-                            <i class="fab fa-whatsapp"></i>
-                            <div>
-                                <h3>WhatsApp</h3>
-                                <p>+213 781 306 713</p>
-                            </div>
-                        </div>
-                        <div class="contact-item">
-                            <i class="fas fa-map-marker-alt"></i>
-                            <div>
-                                <h3 data-translate="contact-location">Location</h3>
-                                <p>Algeria</p>
-                            </div>
-                        </div>
-                    </div>
-                    
-                    <form name="contact" method="POST" data-netlify="true" data-netlify-honeypot="bot-field" class="contact-form">
-                        
-                        <input type="hidden" name="form-name" value="contact">
-                        <p style="display:none;">
-                            <label>Don't fill this out if you're human: <input name="bot-field" /></label>
-                        </p>
-
-                        <div class="form-group">
-                            <input type="text" id="name" name="name" required data-translate-placeholder="placeholder-name">
-                            <label for="name" data-translate="form-name">Your Name</label>
-                        </div>
-                        <div class="form-group">
-                            <input type="email" id="email" name="email" required data-translate-placeholder="placeholder-email">
-                            <label for="email" data-translate="form-email">Your Email</label>
-                        </div>
-                        <div class="form-group">
-                            <textarea id="message" name="message" rows="5" required data-translate-placeholder="placeholder-message"></textarea>
-                            <label for="message" data-translate="form-message">Your Message</label>
-                        </div>
-                        <button type="submit" class="btn btn-primary" data-translate="form-submit">Send Message</button>
-                    </form>
-                </div>
-            </div>
-        </section>
-    </main>
-
-    
-    <footer class="footer">
-        <div class="container">
-            <div class="footer-main">
-                <div class="footer-brand">
-                    <div class="footer-logo">
-                        <span class="logo-text">ABZ</span>
-                    </div>
-                    <p class="footer-description">AI &amp; NLP Enthusiast, Frontend Developer, and UI/UX Designer with over 3 years of experience in building innovative and user-focused digital solutions. Skilled in designing intuitive interfaces, developing responsive web applications, and delivering seamless user experiences. Passionate about applying creativity and technology to solve complex problems, while also providing reliable IT support to ensure efficient and robust systems.</p>
-                    <div class="footer-social">
-                        <a href="https://www.linkedin.com/in/benouali-abdelkader-yahia-zakaria-4a917a247/" target="_blank" class="social-link" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
-                        <a href="https://github.com/benoualiabdelkader" target="_blank" class="social-link" aria-label="GitHub"><i class="fab fa-github"></i></a>
-                        <a href="https://www.behance.net/abdelkabenouali" target="_blank" class="social-link" aria-label="Behance"><i class="fab fa-behance"></i></a>
-                        <a href="https://www.instagram.com/abdelkader_benouali04/" target="_blank" class="social-link" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
-                        <a href="https://www.facebook.com/abdelkader.benouali.2025/" target="_blank" class="social-link" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
-                    </div>
-                </div>
-                <div class="footer-links">
-                    <div class="footer-column">
-                        <h3>Quick Links</h3>
-                        <ul>
-                            <li><a href="#home">Home</a></li>
-                            <li><a href="#about">About</a></li>
-                            <li><a href="#projects">Projects</a></li>
-                            <li><a href="#services">Services</a></li>
-                            <li><a href="#skills">Skills</a></li>
-                            <li><a href="#contact">Contact</a></li>
-                        </ul>
-                    </div>
-                    <div class="footer-column">
-                        <h3>Services</h3>
-                        <ul>
-                            <li><a href="#services">AI Chatbots</a></li>
-                            <li><a href="#services">UI/UX Design</a></li>
-                            <li><a href="#services">Presentation Design</a></li>
-                            <li><a href="#services">Voice Over</a></li>
-                        </ul>
-                    </div>
-                    <div class="footer-column">
-                        <h3>Contact Info</h3>
-                        <ul class="contact-info">
-                            <li><i class="fas fa-envelope"></i> abdelkaderbenouali301@gmail.com</li>
-                            <li><i class="fab fa-whatsapp"></i> +213 781 306 713</li>
-                            <li><i class="fas fa-map-marker-alt"></i> Algeria</li>
-                            <li><i class="fas fa-clock"></i> Available 24/7</li>
-                        </ul>
-                    </div>
-                </div>
-            </div>
-            <div class="footer-bottom">
-                <div class="footer-bottom-content">
-                    <p>&copy; 2025 ABZ. All rights reserved.</p>
-                </div>
-            </div>
-        </div>
-    </footer>
-
-    
-    <div id="projectModal" class="modal">
-        <div class="modal-content">
-            <button class="modal-close" id="modalClose">&times;</button>
-            <div class="modal-body">
-                
-                <div class="modal-image-viewer" id="uiProjectViewer">
-                    
-                    <div id="modalEmbedContainer" class="modal-embed-center">
-                        
-                    </div>
-                </div>
-
-                
-
-                
-                <div class="modal-project-details">
-                    <div class="project-header">
-                        <h2 id="modalTitle" data-translate="modal-title">Project Title</h2>
-                    </div>
-
-                    <div class="project-description">
-                        <h3 data-translate="modal-description-title">Project Description</h3>
-                        <p id="modalDescription"></p>
-                    </div>
-
-                    
-                    <div class="ui-project-details" id="uiProjectDetails">
-                        <div class="project-goals">
-                            <h3>Goals / Features</h3>
-                            <ul id="modalFeatures"></ul>
-                        </div>
-
-                        <div class="project-tools">
-                            <h3>Tools Used</h3>
-                            <div id="modalTech" class="tools-grid"></div>
-                        </div>
-
-                        <div class="project-actions">
-                            <a href="#" class="btn-behance-modal" id="viewOnBehanceBtn" target="_blank" rel="noopener noreferrer" style="display: none;">
-                                <i class="fab fa-behance"></i>
-                                View on Behance
-                            </a>
-                            <a href="#" class="btn-github-modal" id="viewOnGithubBtn" target="_blank" rel="noopener noreferrer" style="display: none;">
-                                <i class="fab fa-github"></i>
-                                View on GitHub
-                            </a>
-                            <a href="#" class="btn btn-primary" id="downloadPresentationBtn" target="_blank" rel="noopener noreferrer" style="display: none;">
-                                <i class="fas fa-eye"></i>
-                                View Demo
-                            </a>
-                        </div>
-                    </div>
-                </div>
-                
-            </div>
-        </div>
+<section class="about" id="about">
+  <div class="intro">
+    <h2 data-ar="من أنا">About me</h2>
+    <p class="big" data-ar="أعمل حيث تلتقي وكلاء الذكاء الاصطناعي بالتفكير النقدي.">I work where AI agents meet critical thinking.</p>
+    <p data-ar="أدرس ماجستير الذكاء الاصطناعي والأمن السيبراني بجامعة عين تموشنت بلحاج بوشعيب. أعمل على المسار كله: تنظيف البيانات، والاسترجاع، وتصميم الأوامر، ثم المنتج الذي يستخدمه الناس. وعملت مع فرق من أكثر من خمس دول.">I’m studying for a master’s in AI and cybersecurity at the University of Ain Temouchent Belhadj Bouchaib. I work across the whole path: cleaning the data, retrieval, prompt design, then the product people use. I’ve worked with teams from more than five countries.</p>
+    <dl>
+      <div><dt data-ar="وكلاء وذكاء اصطناعي">AI and agents</dt><dd>LLMs, RAG, MCP, PyTorch, scikit-learn, OpenCV</dd></div>
+      <div><dt data-ar="برمجيات">Software</dt><dd>Python, TypeScript, React, Node.js, FastAPI, Docker, Git</dd></div>
+    </dl>
+  </div>
+  <ol class="time">
+    <li><time data-ar="منذ أكتوبر 2026">From Oct 2026</time><b data-ar="متدرب، تطوير وكلاء الذكاء الاصطناعي">AI agent developer intern</b><span>NeuralSeek</span></li>
+    <li><time data-ar="منذ سبتمبر 2026">From Sep 2026</time><b data-ar="برنامج القيادة الموسّع">Extended Leadership Program</b><span data-ar="Aspire Institute، بعد إتمام برنامج Aspire Leaders (الدفعة 3)">Aspire Institute, after completing Aspire Leaders (Cohort 3)</span></li>
+    <li><time data-ar="أوت إلى سبتمبر 2026">Aug to Sep 2026</time><b data-ar="متدرب ذكاء اصطناعي">AI intern</b><span data-ar="Mobiiworld، دبي (عن بُعد)">Mobiiworld, Dubai (remote)</span></li>
+    <li><time data-ar="جويلية إلى سبتمبر 2026">Jul to Sep 2026</time><b data-ar="مطوّر رئيسي، مشروعا هاكاثون">Lead developer, two hackathon projects</b><span data-ar="Baseera مع VIRTUALLYEDU، وEchoBreaker لهاكاثون اليونسكو">Baseera with VIRTUALLYEDU, EchoBreaker for UNESCO MIL Youth</span></li>
+    <li><time data-ar="2025 إلى 2027">2025 to 2027</time><b data-ar="ماجستير، الذكاء الاصطناعي والأمن السيبراني">Master’s, AI and cybersecurity</b><span data-ar="جامعة عين تموشنت">University of Ain Temouchent</span></li>
+    <li><time data-ar="2022 إلى 2025">2022 to 2025</time><b data-ar="ليسانس، إعلام آلي">Bachelor’s, computer science</b><span data-ar="جامعة عين تموشنت">University of Ain Temouchent</span></li>
+  </ol>
+  <div class="certs">
+    <h3 data-ar="الشهادات">Certificates</h3>
+    <div>
+      <a href="assets/img/certificates/google-it-support.webp"><img loading="lazy" src="assets/img/certificates/google-it-support.webp" width="1400" height="733" alt=""><span>Google IT Support</span></a>
+      <a href="assets/img/certificates/google-ai-essentials.webp"><img loading="lazy" src="assets/img/certificates/google-ai-essentials.webp" width="883" height="685" alt=""><span>Google AI Essentials</span></a>
+      <a href="assets/img/certificates/microsoft-365-fundamentals.webp"><img loading="lazy" src="assets/img/certificates/microsoft-365-fundamentals.webp" width="1400" height="733" alt=""><span>Microsoft 365 Fundamentals</span></a>
+      <a href="assets/img/certificates/aasu-advanced-computing-2025.webp"><img loading="lazy" src="assets/img/certificates/aasu-advanced-computing-2025.webp" width="720" height="519" alt=""><span data-ar="الجامعة الصيفية الجزائرية الأمريكية 2025">Algerian-American Summer University 2025</span></a>
     </div>
+  </div>
+</section>
+</main>
 
-    
-    <div class="voiceover-viewer" id="voiceoverViewer" style="display: none;">
-        <div class="voiceover-card">
-            <button class="modal-close-compact" id="modalCloseCompact" aria-label="Close">&times;</button>
-            <div class="voiceover-grid">
-                <div class="vv-image-col">
-                    <div class="vv-image-wrapper">
-                        <img id="voiceImage" src="" alt="Voice Over Cover">
-                    </div>
-                    <div id="voiceAudioContainer" class="vv-audio-placeholder"></div>
-                </div>
-
-                <div class="vv-details-col">
-                    <h1 id="voiceTitle" class="vv-title">Title</h1>
-                    <p id="voiceDescription" class="vv-description">Description</p>
-
-                    <div class="vv-meta">
-                        <div class="vv-meta-item">
-                            <i class="fas fa-clock"></i>
-                            <span class="vv-meta-label">Duration:</span>
-                            <span id="voiceDuration" class="vv-meta-value">0:00</span>
-                        </div>
-                        <div class="vv-meta-item">
-                            <i class="fas fa-globe"></i>
-                            <span class="vv-meta-label">Language:</span>
-                            <span id="voiceLanguage" class="vv-meta-value">English</span>
-                        </div>
-                        <div class="vv-meta-item">
-                            <i class="fas fa-tag"></i>
-                            <span class="vv-meta-label">Genre:</span>
-                            <span id="voiceGenre" class="vv-meta-value">Documentary</span>
-                        </div>
-                    </div>
-
-                    <div class="vv-actions">
-                        
-                        <a class="download-audio-btn btn btn-primary" id="downloadAudioBtn" href="#" download role="button" aria-label="Download audio file">
-                            <i class="fas fa-download" aria-hidden="true"></i>
-                            <span>Download Audio</span>
-                        </a>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
-
-    <script>
-        // Inject simple prev/next controls for certificates carousel
-        (function() {
-            const container = document.querySelector('.certificates-slider-container');
-            const slider = document.getElementById('certificatesSlider');
-            if (!container || !slider) return;
-
-            // create buttons if not present
-            if (!container.querySelector('.cert-prev')) {
-                const prev = document.createElement('button');
-                prev.className = 'cert-nav cert-prev';
-                prev.setAttribute('aria-label', 'Previous certificate');
-                prev.innerHTML = '&#9664;';
-                container.insertBefore(prev, container.firstChild);
-                prev.addEventListener('click', () => {
-                    slider.scrollBy({ left: -Math.round(slider.clientWidth * 0.8), behavior: 'smooth' });
-                });
-            }
-
-            if (!container.querySelector('.cert-next')) {
-                const next = document.createElement('button');
-                next.className = 'cert-nav cert-next';
-                next.setAttribute('aria-label', 'Next certificate');
-                next.innerHTML = '&#9654;';
-                container.appendChild(next);
-                next.addEventListener('click', () => {
-                    slider.scrollBy({ left: Math.round(slider.clientWidth * 0.8), behavior: 'smooth' });
-                });
-            }
-
-            // ensure first card is centered on load
-            window.addEventListener('load', () => {
-                const first = slider.querySelector('.certificate-slide');
-                if (first) {
-                    const rect = first.getBoundingClientRect();
-                    slider.scrollLeft = first.offsetLeft - (slider.clientWidth - first.clientWidth) / 2;
-                }
-            });
-        })();
-    </script>
-    
-    <script src="assets/js/script.js" defer></script>
-    
-</div> 
+<footer class="contact" id="contact">
+  <h2 data-ar="لنتحدث عن مشروعك.">Tell me what you’re building.</h2>
+  <p class="links">
+    <a href="https://www.linkedin.com/in/benouali-abdelkader-yahia-zakaria-4a917a247/">LinkedIn</a>
+    <a href="https://github.com/benoualiabdelkader">GitHub</a>
+    <a href="https://wa.me/213781306713">WhatsApp</a>
+    <a href="https://www.behance.net/abdelkabenouali">Behance</a>
+  </p>
+  <p class="end"><span data-ar="عبد القادر يحيى زكرياء بنعوالي، بني صاف، الجزائر">Abdelkader Yahia Zakaria Benouali, Beni Saf, Algeria</span><a href="#home" data-ar="إلى الأعلى">Back to top</a></p>
+</footer>
+<script src="assets/js/main.js"></script>
 </body>
 </html>
-
-
