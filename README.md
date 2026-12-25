@@ -4,32 +4,42 @@ AI agent developer and master's student in AI and cybersecurity, from Beni Saf, 
 
 ![Portfolio cover](assets/img/og.jpg)
 
-A single-page site in English and Arabic, written in plain HTML, CSS and JavaScript. There is no build step.
+An interactive 3D portfolio in English and Arabic. You sail a small fishing boat around a bay; each island is a project, and each project has something to try. Plain HTML, CSS and JavaScript with three.js, and no build step.
 
 ## Projects shown
 
-| Project | What it is | Code |
+| Project | What you can do on the page | Code |
 |---|---|---|
-| Baseera | Digital-literacy coach for Android. 1st place, VIRTUALLYEDU Digital Skills Hackathon 2026 | [Repository](https://github.com/benoualiabdelkader/VirtuallyEDU-Erasmus-Project) |
-| EchoBreaker | Feed simulator showing how algorithms narrow what you see, for the UNESCO MIL Youth Hackathon | [Repository](https://github.com/benoualiabdelkader/echobreaker) |
-| LaborWise AI | Agent for Algerian labour law that answers only from retrieved sources | [Repository](https://github.com/benoualiabdelkader/LaborWise-AI) |
-| DzBac-RAG | Data pipeline that prepares an Algerian baccalaureate corpus for retrieval | [Repository](https://github.com/benoualiabdelkader/DzBac-RAG) |
-| NeuraSight | Object and face detection with YOLOv8 and OpenCV | [Repository](https://github.com/benoualiabdelkader/NeuraSight) |
+| Baseera | Write a post and see how hard it pushes, then get one question back. 1st place, VIRTUALLYEDU Digital Skills Hackathon 2026 | [Repository](https://github.com/benoualiabdelkader/VirtuallyEDU-Erasmus-Project) |
+| Career Application Agent | Pick job requirements; only the ones with evidence join the CV | Private |
+| EchoBreaker | Like a few posts and watch the feed narrow | [Repository](https://github.com/benoualiabdelkader/echobreaker) |
+| DzBac | Follow 2,103 files until they become 62,399 chunks, one point each | [Repository](https://github.com/benoualiabdelkader/DzBac-RAG) |
+| School Timetable Generator | Block slots; a small solver runs 200 candidates and keeps the best | Private |
+| AI Analytics Platform | A live dashboard of your own visit, kept in your browser | Private |
 
-More projects and interface designs are on the page itself.
+The demos are small versions written for this page. They do not call the real products, and nothing you type leaves the browser.
 
 ## Structure
 
 ```
-index.html              page content: English in the markup, Arabic in data-ar attributes
-assets/css/style.css    all styles
-assets/js/main.js       feed demo, dot chart, language switch
-assets/img/             compressed images used by the page
-archive/                original files, not loaded by the page
-  certificates/  presentations/  profile/  screenshots/  ui-design/  voice-over/
+index.html                 page content: English in the markup, Arabic in data-ar attributes
+assets/css/style.css       all styles
+assets/js/main.js          language switch
+assets/js/app.js           starts the 3D scenes
+assets/js/engine.js        one WebGL renderer shared by every scene, plus small helpers
+assets/js/props.js         the objects on the islands
+assets/js/logic.js         demo logic without graphics: scoring, feed, timetable solver
+assets/js/scenes/          one file per scene
+assets/js/vendor/three.js  three.js, trimmed to the parts used (MIT)
+assets/img/                compressed images used by the page
+archive/                   original files, not loaded by the page
 ```
 
+Only the scenes on screen are drawn, and the resolution drops if a device cannot keep up. With reduced motion turned on, nothing moves by itself. Without WebGL, the text, links and controls still work.
+
 ## Run it locally
+
+The scripts are JavaScript modules, so open the page through a server, not by double-clicking the file:
 
 ```bash
 python -m http.server 8000
@@ -47,4 +57,4 @@ Change the English inside the element and the Arabic in its `data-ar` attribute.
 
 ## License
 
-MIT, see [LICENSE](LICENSE).
+MIT, see [LICENSE](LICENSE). three.js is also MIT, © its authors.
