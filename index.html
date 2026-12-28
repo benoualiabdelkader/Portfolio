@@ -12,8 +12,37 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#070405">
 <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+<style>
+/* The loading screen. It lives here so it is drawn before anything else arrives. */
+@property --p { syntax: "<number>"; inherits: true; initial-value: 0; }
+@property --hole { syntax: "<length>"; inherits: true; initial-value: 0px; }
+html { background: #070405; }
+#load { --p: 0; --hole: 0px; position: fixed; inset: 0; z-index: 99; display: grid; place-items: center; background: radial-gradient(60vmax 60vmax at 50% 50%, #4a0c1e, transparent 70%), #070405; color: #F6EFF0; transition: --p 420ms ease-out; }
+#load div { width: min(46vw, 220px); aspect-ratio: 1; border-radius: 50%; padding: 9px; background: conic-gradient(from 0deg, #8E1B3A, #E23A63 calc(var(--p) * 1% - 6%), #FFE3E9 calc(var(--p) * 1%), rgb(255 226 232 / .13) 0); box-shadow: 0 0 110px rgb(179 32 63 / calc(.15 + var(--p) * .005)), inset 0 0 0 1px rgb(255 255 255 / .16); }
+#load img { display: block; width: 100%; height: 100%; border-radius: 50%; border: 4px solid #070405; box-sizing: border-box; background: #1c070e; filter: grayscale(calc(1 - var(--p) / 100)) brightness(calc(.45 + var(--p) * .0055)); }
+#load p { position: absolute; top: calc(50% + min(23vw, 110px) + 22px); margin: 0; font: 600 clamp(20px, 5vw, 26px)/1.5 Alexandria, system-ui, sans-serif; }
+/* The page appears through the circle, which grows until it is the whole screen. */
+#load.out { --hole: 150vmax; transition: --hole 900ms cubic-bezier(.7, 0, .25, 1); -webkit-mask: radial-gradient(circle at 50% 50%, transparent var(--hole), #000 calc(var(--hole) + 2px)); mask: radial-gradient(circle at 50% 50%, transparent var(--hole), #000 calc(var(--hole) + 2px)); pointer-events: none; }
+#load.out p { opacity: 0; transition: opacity 160ms; }
+@media (prefers-reduced-motion: reduce) { #load.out { --hole: 0px; opacity: 0; transition: opacity 250ms; } }
+</style>
+<noscript><style>#load { display: none; }</style></noscript>
 </head>
 <body><div id="root"></div>
+<section id="load" role="status" aria-label="Loading"><div><img src="./photo.webp" alt="" width="220" height="220"></div><p>Abdelkader Benouali</p></section>
+<script>
+(function () {
+  var box = document.getElementById("load"), img = box.querySelector("img"), began = performance.now(), done = 0, left = false, lang;
+  try { lang = localStorage.getItem("portfolio.lang"); } catch (e) {}
+  if (lang === "ar" || (!lang && /^ar/.test(navigator.language))) box.querySelector("p").textContent = "\u0639\u0628\u062f \u0627\u0644\u0642\u0627\u062f\u0631 \u0628\u0646\u0639\u0648\u0627\u0644\u064a";
+  function leave() { if (left) return; left = true; box.style.setProperty("--p", 100); setTimeout(function () { box.classList.add("out"); setTimeout(function () { box.remove(); }, 950); }, 460); }
+  // Three real things to wait for: the photo, the page itself, and its typeface.
+  function step() { done++; box.style.setProperty("--p", done * 32); if (done === 3) setTimeout(leave, Math.max(0, 900 - (performance.now() - began))); }
+  img.complete ? step() : (img.onload = img.onerror = step);
+  addEventListener("page-ready", function () { step(); document.fonts.ready.then(step); }, { once: true });
+  setTimeout(leave, 7000); // never keep a reader waiting behind this screen
+})();
+</script>
 <noscript>Abdelkader Benouali, AI developer. See github.com/benoualiabdelkader</noscript>
 <script type="module" src="/src/main.tsx"></script></body>
 </html>

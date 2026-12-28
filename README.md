@@ -37,6 +37,7 @@ A push to `main` runs the tests and publishes the site (`.github/workflows/ci.ym
 | A tool's logo | `public/logos/tools/`, from [Simple Icons](https://simpleicons.org) (CC0), drawn in the page's colour |
 | Colours, glass and spacing | the top of `src/app.css` |
 | The moving background | `src/backdrop.ts` |
+| The loading screen | `index.html`; it waits for the photo, the page and its typeface, and never longer than 7 seconds |
 | The photo | `public/photo.webp`, square; the original is in `archive/profile/` |
 
 `npm test` fails if the content names a picture, icon or project that does not exist.
