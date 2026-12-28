@@ -30,31 +30,31 @@ export const SKILLS: { name: T; tools: string; proof: string[] }[] = [
   { name: ["Products people understand", "منتجات يفهمها الناس"], tools: "React, TypeScript, Capacitor, interface design", proof: ["baseera", "echobreaker"] },
   { name: ["Services that run", "خدمات تعمل"], tools: "Node.js, FastAPI, Docker, GitHub Actions", proof: ["hissa", "writelens"] },
 ];
-export interface Step { what: T; where: T; when: T; note?: T; logo?: string; mono?: string; link?: string; shows?: string[] }
-export const PATH: { title: T; steps: Step[] }[] = [
-  { title: ["Experience", "الخبرة"], steps: [
+export interface Step { what: T; where: T; when: T; note?: T; logo?: string; icon?: string; link?: string; shows?: string[] }
+export const PATH: { title: T; icon: string; steps: Step[] }[] = [
+  { title: ["Experience", "الخبرة"], icon: "briefcase", steps: [
     { what: ["AI Agent Developer, intern", "مطوّر وكلاء ذكاء اصطناعي، متربص"], where: ["NeuralSeek, remote", "NeuralSeek، عن بعد"], when: ["October to November 2026", "أكتوبر إلى نوفمبر 2026"], note: ["Six weeks, up to Level 3: multi-tier agent architecture. Built LaborWise AI for the mAIstro 2026 intern challenge.", "ستة أسابيع حتى المستوى الثالث: بنية الوكلاء متعددة الطبقات. بنيت LaborWise AI لتحدي المتربصين mAIstro 2026."], logo: "neuralseek.svg", link: "https://neuralseek.com" },
     { what: ["AI intern", "متربص في الذكاء الاصطناعي"], where: ["Mobiiworld, Dubai, remote", "Mobiiworld، دبي، عن بعد"], when: ["August to September 2026", "أوت إلى سبتمبر 2026"], note: ["More than five projects.", "أكثر من خمسة مشاريع."], logo: "mobiiworld.webp", link: "https://mobiiworld.com" }] },
-  { title: ["Hackathons and programs", "الهاكاثونات والبرامج"], steps: [
+  { title: ["Hackathons and programs", "الهاكاثونات والبرامج"], icon: "trophy", steps: [
     { what: ["Winner, Digital Skills Hackathon", "الفائز بهاكاثون المهارات الرقمية"], where: ["VirtuallyEDU, Erasmus+", "VirtuallyEDU، ‏Erasmus+"], when: ["July to September 2026", "جويلية إلى سبتمبر 2026"], note: ["More than 17 courses and 10 assignments, then first place with Baseera.", "أكثر من 17 دورة و10 واجبات، ثم المركز الأول مع بصيرة."], logo: "virtuallyedu.webp", link: "https://virtuallyedu.eu", shows: ["baseera"] },
-    { what: ["Lead developer, participant", "المطوّر الرئيسي، مشارك"], where: ["UNESCO Youth Hackathon", "هاكاثون اليونسكو للشباب"], when: ["July to September 2026", "جويلية إلى سبتمبر 2026"], mono: "UN", shows: ["echobreaker"] },
-    { what: ["Extended Leadership Program", "برنامج القيادة الممتد"], where: ["Aspire Institute", "Aspire Institute"], when: ["Since September 2026", "منذ سبتمبر 2026"], note: ["After graduating from the Aspire Leaders Program, Cohort 3, July to September 2026.", "بعد التخرج من برنامج Aspire Leaders، الدفعة 3، جويلية إلى سبتمبر 2026."], mono: "A" }] },
-  { title: ["Volunteering", "التطوع"], steps: [{ what: ["Volunteer", "متطوع"], where: ["Acquaint", "Acquaint"], when: ["Since July 2026", "منذ جويلية 2026"], note: ["Onboarding completed, for one-to-one conversations between people from different cultures.", "أتممت التكوين، من أجل محادثات فردية بين أشخاص من ثقافات مختلفة."], logo: "acquaint.svg", link: "https://www.acquaint.org" }] },
-  { title: ["Education", "التعليم"], steps: [
+    { what: ["Lead developer, participant", "المطوّر الرئيسي، مشارك"], where: ["UNESCO Youth Hackathon", "هاكاثون اليونسكو للشباب"], when: ["July to September 2026", "جويلية إلى سبتمبر 2026"], icon: "globe-hemisphere-west", shows: ["echobreaker"] },
+    { what: ["Extended Leadership Program", "برنامج القيادة الممتد"], where: ["Aspire Institute", "Aspire Institute"], when: ["Since September 2026", "منذ سبتمبر 2026"], note: ["After graduating from the Aspire Leaders Program, Cohort 3, July to September 2026.", "بعد التخرج من برنامج Aspire Leaders، الدفعة 3، جويلية إلى سبتمبر 2026."], icon: "compass" }] },
+  { title: ["Volunteering", "التطوع"], icon: "hand-heart", steps: [{ what: ["Volunteer", "متطوع"], where: ["Acquaint", "Acquaint"], when: ["Since July 2026", "منذ جويلية 2026"], note: ["Onboarding completed, for one-to-one conversations between people from different cultures.", "أتممت التكوين، من أجل محادثات فردية بين أشخاص من ثقافات مختلفة."], logo: "acquaint.svg", link: "https://www.acquaint.org" }] },
+  { title: ["Education", "التعليم"], icon: "graduation-cap", steps: [
     { what: ["Master, AI and Cybersecurity", "ماستر، الذكاء الاصطناعي والأمن السيبراني"], where: ["University of Ain Temouchent Belhadj Bouchaib", "جامعة عين تموشنت بلحاج بوشعيب"], when: ["September 2025 to July 2027", "سبتمبر 2025 إلى جويلية 2027"], logo: "ubbat.webp", link: "https://www.univ-temouchent.edu.dz" },
     { what: ["Bachelor, Computer Science", "ليسانس، إعلام آلي"], where: ["University of Ain Temouchent Belhadj Bouchaib", "جامعة عين تموشنت بلحاج بوشعيب"], when: ["September 2022 to June 2025", "سبتمبر 2022 إلى جوان 2025"], logo: "ubbat.webp" },
-    { what: ["Baccalaureate, Experimental Sciences", "بكالوريا، علوم تجريبية"], where: ["Ben Issa Attar High School", "ثانوية بن عيسى عطار"], when: ["September 2019 to July 2022", "سبتمبر 2019 إلى جويلية 2022"], note: ["3.06 out of 4. Mathematics and physics competitions, school sports.", "3.06 من 4. مسابقات الرياضيات والفيزياء والرياضة المدرسية."], mono: "B" }] },
+    { what: ["Baccalaureate, Experimental Sciences", "بكالوريا، علوم تجريبية"], where: ["Ben Issa Attar High School", "ثانوية بن عيسى عطار"], when: ["September 2019 to July 2022", "سبتمبر 2019 إلى جويلية 2022"], note: ["3.06 out of 4. Mathematics and physics competitions, school sports.", "3.06 من 4. مسابقات الرياضيات والفيزياء والرياضة المدرسية."], icon: "student" }] },
 ];
 const V = "https://www.coursera.org/account/accomplishments/", SH = "https://coursera.org/share/";
 export interface Cert { name: T; when?: T; link?: string; img?: string; parts?: [string, string][] }
-export const CERTS: { by: T; logo?: string; mono?: string; items: Cert[] }[] = [
+export const CERTS: { by: T; logo?: string; icon?: string; items: Cert[] }[] = [
   { by: ["Google", "Google"], logo: "google.svg", items: [
     { name: ["Google IT Support", "Google IT Support"], when: ["November 2024", "نوفمبر 2024"], link: V + "specialization/GCE48W62HKVF", img: "google-it-support.webp", parts: [["Technical Support Fundamentals", SH + "0eeb5784e8b4151fc325e17c1824afe5"], ["Computer Networking", SH + "06c43360e8d701f9e248edb4637bdd36"], ["Operating Systems", SH + "e076824f2d09b2ef1c0231358f9cbf88"], ["System Administration", SH + "26d6d7cc99ca37dda790c21bf130a540"], ["IT Security", SH + "53d27519365fa91855a56cb7c7e9dd4b"]] },
     { name: ["Crash Course on Python", "Crash Course on Python"], when: ["October 2025", "أكتوبر 2025"], link: V + "verify/CLGGTK62WSHC" }, { name: ["Google AI Essentials", "Google AI Essentials"], link: V + "verify/4C4OVLW3OTFU", img: "google-ai-essentials.webp" }] },
   { by: ["Microsoft", "Microsoft"], logo: "microsoft.svg", items: [{ name: ["Microsoft 365 Fundamentals", "Microsoft 365 Fundamentals"], when: ["June 2024", "جوان 2024"], link: V + "specialization/HBNELWZMCG63", img: "microsoft-365-fundamentals.webp", parts: [["Excel", V + "certificate/DVBJ8JCWMKBV"], ["PowerPoint", SH + "0a2c196c7405f12ba3075257ef1d8ed6"], ["Word", V + "certificate/RQGB96LX3QJE"]] }] },
   { by: ["NeuralSeek", "NeuralSeek"], logo: "neuralseek.svg", items: [{ name: ["AI agents: Level 1, Level 3 and completion", "وكلاء الذكاء الاصطناعي: المستوى 1 والمستوى 3 والإتمام"], when: ["November 2026", "نوفمبر 2026"] }] },
   { by: ["University of Ain Temouchent", "جامعة عين تموشنت"], logo: "ubbat.webp", items: [{ name: ["Advanced Computing Track, Algerian-American Summer University", "مسار الحوسبة المتقدمة، الجامعة الصيفية الجزائرية الأمريكية"], when: ["July to August 2025", "جويلية إلى أوت 2025"], img: "aasu-advanced-computing-2025.webp" }] },
-  { by: ["Mohamed Boudiaf School of Computer Sciences", "مدرسة محمد بوضياف لعلوم الحاسوب"], mono: "MB", items: [{ name: ["Computer Maintenance, two months", "صيانة الحاسوب، شهران"], when: ["April 2025", "أفريل 2025"] }] },
+  { by: ["Mohamed Boudiaf School of Computer Sciences", "مدرسة محمد بوضياف لعلوم الحاسوب"], icon: "desktop-tower", items: [{ name: ["Computer Maintenance, two months", "صيانة الحاسوب، شهران"], when: ["April 2025", "أفريل 2025"] }] },
 ];
 export const EARLIER: { id?: string; name: string; what: T; link: string }[] = [
   { id: "laborwise", name: "LaborWise AI", what: ["Algerian labour law, answered only from its sources", "قانون العمل الجزائري، بأجوبة من مصادره فقط"], link: GH + "LaborWise-AI" },
