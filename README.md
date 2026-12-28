@@ -34,6 +34,7 @@ A push to `main` runs the tests and publishes the site (`.github/workflows/ci.ym
 | A project's picture | `public/work/`, 1280 x 800 webp |
 | A certificate's picture | `public/certificates/` |
 | An institution's logo | `public/logos/`, shown on a light plate so its own colours stay true |
+| A tool's logo | `public/logos/tools/`, from [Simple Icons](https://simpleicons.org) (CC0), drawn in the page's colour |
 | Colours, glass and spacing | the top of `src/app.css` |
 | The moving background | `src/backdrop.ts` |
 | The photo | `public/photo.webp`, square; the original is in `archive/profile/` |
