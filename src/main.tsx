@@ -7,6 +7,7 @@ import "@fontsource/alexandria/arabic-400.css";
 import "@fontsource/alexandria/arabic-600.css";
 import "@phosphor-icons/web/bold";
 import "@phosphor-icons/web/fill";
+import "./colours.css";
 import "./app.css";
 import { App } from "./App";
 createRoot(document.getElementById("root")!).render(<App />);

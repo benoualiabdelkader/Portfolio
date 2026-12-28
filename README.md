@@ -35,12 +35,28 @@ A push to `main` runs the tests and publishes the site (`.github/workflows/ci.ym
 | A certificate's picture | `public/certificates/` |
 | An institution's logo | `public/logos/`, shown on a light plate so its own colours stay true |
 | A tool's logo | `public/logos/tools/`, from [Simple Icons](https://simpleicons.org) (CC0), drawn in the page's colour |
-| Colours, glass and spacing | the top of `src/app.css` |
+| Colours, glass and spacing | `src/colours.css` for the nine colours, `src/app.css` for the rest |
 | The moving background | `src/backdrop.ts` |
 | The loading screen | `index.html`; it waits for the photo, the page and its typeface, and never longer than 7 seconds |
 | The photo | `public/photo.webp`, square; the original is in `archive/profile/` |
 
 `npm test` fails if the content names a picture, icon or project that does not exist.
+
+## Colours
+
+| Name | Value | Job |
+|---|---|---|
+| `black` | `#070405` | the page |
+| `panel` | `#170A0E` | a raised surface |
+| `wine-deep` | `#3A0A18` | shade and depth |
+| `wine-dark` | `#6D1228` | quiet marks |
+| `wine` | `#8E1B3A` | the one action, and what is selected |
+| `wine-light` | `#B3203F` | the same, under the pointer |
+| `rose` | `#F0A3B4` | icons, links, focus and what is open |
+| `white` | `#F6EFF0` | text |
+| `soft` | `#C3B3B7` | second-rank text |
+
+Lines and fills are these colours made see-through. Official logos and the photo keep their own colours. A test fails when any other colour appears.
 
 ## How it is made
 

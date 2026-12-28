@@ -1,0 +1,6 @@
+/* The colour system. Nine colours, one job each. Nothing below this block may name a colour of its own: tests/colours.test.ts checks.
+   black      the page            panel      a raised surface      wine-deep  shade and depth
+   wine-dark  quiet marks         wine       the one action, and what is selected         wine-light  the same, under the pointer
+   rose       icons, links, focus and what is open                white      text         soft       second-rank text */
+:root { --black: #070405; --panel: #170A0E; --wine-deep: #3A0A18; --wine-dark: #6D1228; --wine: #8E1B3A; --wine-light: #B3203F; --rose: #F0A3B4; --white: #F6EFF0; --soft: #C3B3B7;
+  --fill: color-mix(in srgb, var(--white) 8%, transparent); --fill-strong: color-mix(in srgb, var(--white) 17%, transparent); --line: color-mix(in srgb, var(--white) 16%, transparent); --line-strong: color-mix(in srgb, var(--rose) 48%, transparent); --shade: color-mix(in srgb, var(--black) 55%, transparent); }
