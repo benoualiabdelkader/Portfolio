@@ -7,9 +7,9 @@ void main() {
   vec2 q = gl_FragCoord.xy / size, p = (gl_FragCoord.xy - .5 * size) / min(size.y, size.x * 1.2) * 2.1; p.x *= dir; vec2 e = vec2(.012, 0.);
   float h = fold(p); vec3 n = normalize(vec3(h - fold(p + e.xy), h - fold(p + e.yx), .017)), l = normalize(vec3(light.x * dir * .5 - .45, light.y * .4 + .55, .62)), v = vec3(0., 0., 1.);
   float d = max(dot(n, l), 0.), s = pow(max(dot(n, normalize(l + v)), 0.), 30.), rim = pow(1. - max(n.z, 0.), 2.2);
-  vec3 c = mix(vec3(.012, .005, .008), vec3(.30, .035, .095), d * d) + vec3(.56, .15, .23) * s * .42 + vec3(.19, .02, .055) * rim * .7;
+  vec3 c = mix(vec3(.012, .005, .008), vec3(.36, .045, .12), d * d) + vec3(.66, .17, .28) * s * .5 + vec3(.24, .025, .075) * rim * .75;
   float far = fold(p * .55 + vec2(4., 1.7)); c += vec3(.13, .012, .035) * smoothstep(.1, .9, far) * (1. - d);
-  float beam = smoothstep(.55, 0., abs(p.x * .8 + p.y * .55 - .75 - .15 * sin(t * .13))); c += vec3(.12, .02, .04) * beam * beam; c += vec3(.90, .66, .68) * (dust(p, 4.) * .3 + dust(p + 9., 7.) * .2) * (.25 + beam);
+  float beam = smoothstep(.55, 0., abs(p.x * .8 + p.y * .55 - .75 - .15 * sin(t * .13))); c += vec3(.17, .03, .06) * beam * beam; c += vec3(.95, .55, .62) * (dust(p, 4.) * .5 + dust(p + 9., 7.) * .32) * (.25 + beam);
   float x = dir > 0. ? q.x : 1. - q.x; c *= mix(.2, 1., smoothstep(.1, .85, x + .18 * (q.y - .5))) * dim;
   c += (fract(sin(dot(gl_FragCoord.xy, vec2(12.9898, 78.233))) * 43758.5453) - .5) / 160.; gl_FragColor = vec4(c + vec3(.012, .006, .008), 1.); }`;
 export function silk(canvas: HTMLCanvasElement): () => void {
@@ -19,7 +19,7 @@ export function silk(canvas: HTMLCanvasElement): () => void {
   g.useProgram(prog); g.bindBuffer(g.ARRAY_BUFFER, g.createBuffer()); g.bufferData(g.ARRAY_BUFFER, new Float32Array([-1, -1, 3, -1, -1, 3]), g.STATIC_DRAW); const a = g.getAttribLocation(prog, "a"); g.enableVertexAttribArray(a); g.vertexAttribPointer(a, 2, g.FLOAT, false, 0, 0);
   const at = (n: string) => g.getUniformLocation(prog, n), u = { size: at("size"), light: at("light"), t: at("t"), dim: at("dim"), dir: at("dir") }, still = matchMedia("(prefers-reduced-motion: reduce)").matches;
   let x = 0, y = 0, tx = 0, ty = 0, id = 0, last = 0;
-  const draw = (now: number) => { x += (tx - x) * 0.05; y += (ty - y) * 0.05; const p = Math.min(1, scrollY / innerHeight); g.uniform2f(u.size, canvas.width, canvas.height); g.uniform2f(u.light, x, y); g.uniform1f(u.t, still ? 9 : 9 + now / 1000 + scrollY * 0.004); g.uniform1f(u.dim, 1 - p * 0.7); g.uniform1f(u.dir, document.documentElement.dir === "rtl" ? -1 : 1); g.drawArrays(g.TRIANGLES, 0, 3); };
+  const draw = (now: number) => { x += (tx - x) * 0.05; y += (ty - y) * 0.05; const p = Math.min(1, scrollY / innerHeight); g.uniform2f(u.size, canvas.width, canvas.height); g.uniform2f(u.light, x, y); g.uniform1f(u.t, still ? 9 : 9 + now / 1000 + scrollY * 0.004); g.uniform1f(u.dim, 1 - p * 0.55); g.uniform1f(u.dir, document.documentElement.dir === "rtl" ? -1 : 1); g.drawArrays(g.TRIANGLES, 0, 3); };
   const size = () => { const k = innerWidth < 800 ? 0.85 : 0.75; canvas.width = Math.round(innerWidth * k); canvas.height = Math.round(innerHeight * k); g.viewport(0, 0, canvas.width, canvas.height); draw(performance.now()); };
   const loop = (now: number) => { id = requestAnimationFrame(loop); if (document.hidden || now - last < (scrollY > innerHeight ? 60 : 30)) return; last = now; draw(now); };
   const point = (e: PointerEvent) => { if (e.pointerType === "mouse") { tx = (e.clientX / innerWidth) * 2 - 1; ty = 1 - (e.clientY / innerHeight) * 2; } }, redraw = () => draw(performance.now()), turned = new MutationObserver(redraw);
