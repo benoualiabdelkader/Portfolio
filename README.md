@@ -35,12 +35,13 @@ A push to `main` runs the tests and publishes the site (`.github/workflows/ci.ym
 | A certificate's picture | `public/certificates/` |
 | An institution's logo | `public/logos/`, shown on a light plate so its own colours stay true |
 | Colours, glass and spacing | the top of `src/app.css` |
-| The 3D glass behind the page | `src/glass.ts` |
+| The moving background | `src/backdrop.ts` |
+| The photo | `public/photo.webp`, square; the original is in `archive/profile/` |
 
 `npm test` fails if the content names a picture, icon or project that does not exist.
 
 ## How it is made
 
-React, TypeScript and Vite. The type is Alexandria for Latin and Arabic. Icons are Phosphor. The glass is three.js: it loads after the text, lowers its own resolution on slow machines, slows down once you scroll past the first screen, and stands still when the reader asks for less motion. Without WebGL a plain gradient stays. The site keeps one thing in the browser, the chosen language, and sends nothing anywhere.
+React, TypeScript and Vite. The type is Alexandria for Latin and Arabic. Icons are Phosphor. The background is one small WebGL shader, burgundy silk in moving light: it draws at a low resolution, slows down past the first screen, and stands still when the reader asks for less motion. Without WebGL a plain gradient stays. The site keeps one thing in the browser, the chosen language, and sends nothing anywhere.
 
 Logos belong to their institutions. `archive/` holds older presentations, screenshots and certificates.
