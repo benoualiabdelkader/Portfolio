@@ -2,7 +2,7 @@ import { useEffect, useRef, useState } from "react";
 import { DZBAC } from "../content";
 import { useT } from "../lang";
 /** One ramp from rose through burgundy to deep wine: the larger the group, the lighter its dots. */
-const STOPS = [[240, 163, 180], [179, 32, 63], [84, 16, 34]], shade = (i: number, n: number) => { const p = n < 2 ? 0 : (i / (n - 1)) * 2, k = Math.min(1, Math.floor(p)); return `rgb(${STOPS[k].map((v, c) => Math.round(v + (STOPS[k + 1][c] - v) * (p - k))).join(" ")})`; };
+const STOPS = [[230, 179, 184], [158, 34, 68], [87, 18, 38]], shade = (i: number, n: number) => { const p = n < 2 ? 0 : (i / (n - 1)) * 2, k = Math.min(1, Math.floor(p)); return `rgb(${STOPS[k].map((v, c) => Math.round(v + (STOPS[k + 1][c] - v) * (p - k))).join(" ")})`; };
 /** One dot for each of the 2,103 source files. The dots walk to their new group when you sort them again. */
 export function DzField() {
   const t = useT(), ref = useRef<HTMLCanvasElement>(null), dots = useRef<{ x: number; y: number }[]>([]), [by, setBy] = useState(0), [hot, setHot] = useState(-1), rows = DZBAC[by].rows, total = rows.reduce((n, r) => n + r[1], 0);

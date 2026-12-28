@@ -46,15 +46,15 @@ A push to `main` runs the tests and publishes the site (`.github/workflows/ci.ym
 
 | Name | Value | Job |
 |---|---|---|
-| `black` | `#070405` | the page |
-| `panel` | `#170A0E` | a raised surface |
-| `wine-deep` | `#3A0A18` | shade and depth |
-| `wine-dark` | `#6D1228` | quiet marks |
-| `wine` | `#8E1B3A` | the one action, and what is selected |
-| `wine-light` | `#B3203F` | the same, under the pointer |
-| `rose` | `#F0A3B4` | icons, links, focus and what is open |
-| `white` | `#F6EFF0` | text |
-| `soft` | `#C3B3B7` | second-rank text |
+| `black` | `#0A0507` | the page |
+| `panel` | `#1B0D12` | a raised surface |
+| `wine-deep` | `#320B18` | shade and depth |
+| `wine-dark` | `#5C1429` | quiet marks |
+| `wine` | `#851938` | the one action, and what is selected |
+| `wine-light` | `#A32547` | the same, under the pointer |
+| `rose` | `#E6B3B8` | icons, links, focus and what is open |
+| `white` | `#F7F1EF` | text |
+| `soft` | `#CABCBC` | second-rank text |
 
 Lines and fills are these colours made see-through. Official logos and the photo keep their own colours. A test fails when any other colour appears.
 
