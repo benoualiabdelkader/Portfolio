@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-5 -40.2 138 138">
+  <style>.m{stroke:#4542F2}@media (prefers-color-scheme:dark){.m{stroke:#8D8BFF}}</style>
+  <g class="m" fill="none" stroke-width="7.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M25 3 H51 M24 54 H51 M25 3 L13.5 24 M14 36 L24 54 M50 3 L61 24 M60 36 L51 54"/>
+    <path d="M78 3 H104 M78 54 H104 M78 3 L68 24 M68 36 L78 54 M104 3 L115 24 M114 36 L105 54"/>
+    <path d="M1 29.8 H25 M50 29.8 H75 M103 29.8 H127"/>
+  </g>
+</svg>

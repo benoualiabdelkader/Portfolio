@@ -1,0 +1,12 @@
+import { createRoot } from "react-dom/client";
+import "@fontsource/alexandria/latin-300.css";
+import "@fontsource/alexandria/latin-400.css";
+import "@fontsource/alexandria/latin-600.css";
+import "@fontsource/alexandria/arabic-300.css";
+import "@fontsource/alexandria/arabic-400.css";
+import "@fontsource/alexandria/arabic-600.css";
+import "@phosphor-icons/web/bold";
+import "@phosphor-icons/web/fill";
+import "./app.css";
+import { App } from "./App";
+createRoot(document.getElementById("root")!).render(<App />);
