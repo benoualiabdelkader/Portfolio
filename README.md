@@ -38,7 +38,7 @@ A push to `main` runs the tests and publishes the site (`.github/workflows/ci.ym
 | Colours, glass and spacing | `src/colours.css` for the nine colours, `src/app.css` for the rest |
 | The moving background | `src/backdrop.ts` |
 | The loading screen | `index.html`; it waits for the photo, the page and its typeface, and never longer than 7 seconds |
-| The photo | `public/photo.webp`, square; the original is in `archive/profile/` |
+| The photo | `public/photo.jpg`, square; the original is in `archive/profile/` |
 
 `npm test` fails if the content names a picture, icon or project that does not exist.
 

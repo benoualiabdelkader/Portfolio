@@ -8,7 +8,7 @@ const pairs = (v: unknown): [string, string][] => Array.isArray(v) ? (v.length =
 const { PROJECTS, DZBAC, SKILLS, PATH, CERTS, EARLIER, CONTACT } = C;
 
 test("every picture the content names is in the repository", () => {
-  const files = [...PROJECTS.flatMap((p) => (p.shot ? [`work/${p.shot}.webp`] : [])), ...PATH.flatMap((g) => g.steps).concat(CERTS as never).flatMap((x) => (x.logo ? [`logos/${x.logo}`] : [])), ...CERTS.flatMap((c) => c.items).flatMap((x) => (x.img ? [`certificates/${x.img}`] : [])), ...SKILLS.flatMap((k) => k.tools).flatMap(([, i]) => (i.startsWith("tool:") ? [`logos/tools/${i.slice(5)}.svg`] : [])), "logos/hf.svg", "photo.webp", "og.jpg", "favicon.svg"];
+  const files = [...PROJECTS.flatMap((p) => (p.shot ? [`work/${p.shot}.webp`] : [])), ...PATH.flatMap((g) => g.steps).concat(CERTS as never).flatMap((x) => (x.logo ? [`logos/${x.logo}`] : [])), ...CERTS.flatMap((c) => c.items).flatMap((x) => (x.img ? [`certificates/${x.img}`] : [])), ...SKILLS.flatMap((k) => k.tools).flatMap(([, i]) => (i.startsWith("tool:") ? [`logos/tools/${i.slice(5)}.svg`] : [])), "logos/hf.svg", "photo.jpg", "og.jpg", "favicon.svg"];
   expect(files.filter((f) => !existsSync("public/" + f))).toEqual([]);
 });
 test("every proof points at a project that exists", () => {
