@@ -56,13 +56,13 @@ export const CERTS: { by: T; logo?: string; mono?: string; items: Cert[] }[] = [
   { by: ["University of Ain Temouchent", "جامعة عين تموشنت"], logo: "ubbat.webp", items: [{ name: ["Advanced Computing Track, Algerian-American Summer University", "مسار الحوسبة المتقدمة، الجامعة الصيفية الجزائرية الأمريكية"], when: ["July to August 2025", "جويلية إلى أوت 2025"], img: "aasu-advanced-computing-2025.webp" }] },
   { by: ["Mohamed Boudiaf School of Computer Sciences", "مدرسة محمد بوضياف لعلوم الحاسوب"], mono: "MB", items: [{ name: ["Computer Maintenance, two months", "صيانة الحاسوب، شهران"], when: ["April 2025", "أفريل 2025"] }] },
 ];
-export const EARLIER: { id?: string; name: string; what: T; link: string; img?: string }[] = [
+export const EARLIER: { id?: string; name: string; what: T; link: string }[] = [
   { id: "laborwise", name: "LaborWise AI", what: ["Algerian labour law, answered only from its sources", "قانون العمل الجزائري، بأجوبة من مصادره فقط"], link: GH + "LaborWise-AI" },
   { name: "EcoSentinel", what: ["River pollution, predicted from sensors", "توقع تلوث الأنهار من المستشعرات"], link: GH + "eco-sentinel-project" },
-  { name: "NeuraSight", what: ["Finds objects and faces in video", "يكشف الأشياء والوجوه في الفيديو"], link: GH + "NeuraSight", img: "neurasight-detection.webp" },
-  { name: "NewsBot", what: ["News summaries and checks", "ملخصات الأخبار والتحقق منها"], link: GH + "NewsBot", img: "newsbot.webp" },
-  { name: "Wanderlust AI", what: ["Plans a trip", "يخطط لرحلتك"], link: GH + "Wanderlust-AI", img: "wanderlust.webp" },
-  { name: "PrimeVision", what: ["Films and series to follow", "أفلام ومسلسلات للمتابعة"], link: GH + "PrimeVision", img: "primevision.webp" },
+  { name: "NeuraSight", what: ["Finds objects and faces in video", "يكشف الأشياء والوجوه في الفيديو"], link: GH + "NeuraSight" },
+  { name: "NewsBot", what: ["News summaries and checks", "ملخصات الأخبار والتحقق منها"], link: GH + "NewsBot" },
+  { name: "Wanderlust AI", what: ["Plans a trip", "يخطط لرحلتك"], link: GH + "Wanderlust-AI" },
+  { name: "PrimeVision", what: ["Films and series to follow", "أفلام ومسلسلات للمتابعة"], link: GH + "PrimeVision" },
   { name: "Tech Nova Shop", what: ["An online shop, start to end", "متجر إلكتروني كامل"], link: GH + "Tech-Nova-Shop" },
   { name: "Petit Calin", what: ["A product site, from my internship", "موقع منتجات من فترة تربصي"], link: GH + "Demo" },
 ];
