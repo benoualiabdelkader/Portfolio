@@ -35,8 +35,8 @@ A push to `main` runs the tests and publishes the site (`.github/workflows/ci.ym
 | A certificate's picture | `public/certificates/` |
 | An institution's logo | `public/logos/`, shown on a light plate so its own colours stay true |
 | A tool's logo | `public/logos/tools/`, from [Simple Icons](https://simpleicons.org) (CC0), drawn in the page's colour |
-| Colours, glass and spacing | `src/colours.css` for the nine colours, `src/app.css` for the rest |
-| The moving background | `src/backdrop.ts` |
+| Colours, glass and spacing | `src/colours.css` for the twelve colours, `src/app.css` for the rest |
+| The moving background | `src/galaxy.ts` |
 | The loading screen | `index.html`; it waits for the photo, the page and its typeface, and never longer than 7 seconds |
 | The photo | `public/photo.jpg`, square; the original is in `archive/profile/` |
 
@@ -46,20 +46,23 @@ A push to `main` runs the tests and publishes the site (`.github/workflows/ci.ym
 
 | Name | Value | Job |
 |---|---|---|
-| `black` | `#0A0507` | the page |
-| `panel` | `#1B0D12` | a raised surface |
+| `black` | `#06040B` | the page |
+| `panel` | `#150D1B` | a raised surface |
 | `wine-deep` | `#320B18` | shade and depth |
 | `wine-dark` | `#5C1429` | quiet marks |
 | `wine` | `#851938` | the one action, and what is selected |
 | `wine-light` | `#A32547` | the same, under the pointer |
 | `rose` | `#E6B3B8` | icons, links, focus and what is open |
 | `white` | `#F7F1EF` | text |
-| `soft` | `#CABCBC` | second-rank text |
+| `soft` | `#CDC3D2` | second-rank text |
+| `blue` | `#5B99FF` | light of a world: Career Agent, WriteLens |
+| `violet` | `#A880FF` | light of a world: Hissa, DzBac |
+| `gold` | `#FFC26B` | light of a world: EchoBreaker |
 
 Lines and fills are these colours made see-through. Official logos and the photo keep their own colours. A test fails when any other colour appears.
 
 ## How it is made
 
-React, TypeScript and Vite. The type is Alexandria for Latin and Arabic. Icons are Phosphor. The background is one small WebGL shader, burgundy silk in moving light: it draws at a low resolution, slows down past the first screen, and stands still when the reader asks for less motion. Without WebGL a plain gradient stays. The site keeps one thing in the browser, the chosen language, and sends nothing anywhere.
+React, TypeScript and Vite. The type is Alexandria for Latin and Arabic. Icons are Phosphor. The background is a sky in WebGL, with no library: a nebula at low resolution and one cloud of stars that changes shape on the way down, from a galaxy around the portrait to a planet for each project, a network for the skills, a spiral for the path and a star for the contact. A slow machine gets fewer pixels and frames, and the sky stands still when the reader asks for less motion. Without WebGL a plain gradient stays. The site keeps one thing in the browser, the chosen language, and sends nothing anywhere.
 
 Logos belong to their institutions. `archive/` holds older presentations, screenshots and certificates.

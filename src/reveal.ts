@@ -1,4 +1,4 @@
-const MOVES: [selector: string, move: string][] = [["main > section:not(.hero) > h2", "title"], [".names > a", "side"], [".window", "stand"], [".about > div", "rise"], [".cards > article", "rise"], [".leg > h3", "side"], [".stop", "rise"], [".praise > figure", "rise"], [".issuers > article", "rise"], [".earlier li", "rise"], [".contact > *", "rise"]];
+const MOVES: [selector: string, move: string][] = [["main > section:not(.hero) > h2", "title"], [".stand", "stand"], [".about > *", "rise"], [".cards > article", "rise"], [".leg > h3", "side"], [".stop", "rise"], [".praise > figure", "rise"], [".issuers > article", "rise"], [".earlier li", "rise"], [".contact > *", "rise"]];
 /** Each block arrives once, when the reader gets to it. Neighbours follow one another. Without this script, or with less motion, everything is simply there. */
 export function reveal(): () => void {
   if (matchMedia("(prefers-reduced-motion: reduce)").matches) return () => {};

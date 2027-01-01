@@ -1,6 +1,7 @@
-/* The colour system. Nine colours in one burgundy hue, one job each. Burgundy is spent on few things, so it is seen: everything second to them is glass. Nothing below this block may name a colour of its own: tests/colours.test.ts checks.
+/* The colour system. Nine burgundy and night colours, one job each, and three lights from the sky. Burgundy is spent on few things, so it is seen: everything second to them is glass. Nothing below this block may name a colour of its own: tests/colours.test.ts checks.
    black      the page            panel      a raised surface      wine-deep  shade and depth
    wine-dark  quiet marks         wine       the main action, and what is selected         wine-light  the same, under the pointer
-   rose       icons, links, focus and what is open                white      text         soft       second-rank text */
-:root { --black: #0A0507; --panel: #1B0D12; --wine-deep: #320B18; --wine-dark: #5C1429; --wine: #851938; --wine-light: #A32547; --rose: #E6B3B8; --white: #F7F1EF; --soft: #CABCBC;
+   rose       icons, links, focus and what is open                white      text         soft       second-rank text
+   blue, violet, gold      the light of a world: glows, rings and the motto, never small text */
+:root { --black: #06040B; --panel: #150D1B; --wine-deep: #320B18; --wine-dark: #5C1429; --wine: #851938; --wine-light: #A32547; --rose: #E6B3B8; --white: #F7F1EF; --soft: #CDC3D2; --blue: #5B99FF; --violet: #A880FF; --gold: #FFC26B;
   --fill: color-mix(in srgb, var(--white) 7%, transparent); --fill-strong: color-mix(in srgb, var(--white) 14%, transparent); --line: color-mix(in srgb, var(--white) 13%, transparent); --line-strong: color-mix(in srgb, var(--rose) 38%, transparent); --shade: color-mix(in srgb, var(--black) 55%, transparent); }
